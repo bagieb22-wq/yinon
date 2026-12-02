@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+        <!-- Google Consent Mode v2 (Israeli Privacy Protection Law Amendment 13 / GDPR Default: Denied) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+
+      (function() {
+        var hasAnalytics = false;
+        var hasMarketing = false;
+        try {
+          var consent = localStorage.getItem('ibs_cookie_consent');
+          var prefs = JSON.parse(localStorage.getItem('ibs_cookie_preferences') || '{}');
+          if (consent === 'all') {
+            hasAnalytics = true;
+            hasMarketing = true;
+          } else if (consent === 'custom') {
+            hasAnalytics = !!prefs.analytics;
+            hasMarketing = !!prefs.marketing;
+          }
+        } catch(e) {}
+
+        window._ibs_has_analytics_consent = hasAnalytics;
+        window._ibs_has_marketing_consent = hasMarketing;
+
+        gtag('consent', 'default', {
+          'analytics_storage': hasAnalytics ? 'granted' : 'denied',
+          'ad_storage': hasMarketing ? 'granted' : 'denied',
+          'ad_user_data': hasMarketing ? 'granted' : 'denied',
+          'ad_personalization': hasMarketing ? 'granted' : 'denied'
+        });
+      })();
+    </script>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5WGJH8GW');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google tag (gtag.js) - Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JSQCTTDWQ2"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'G-JSQCTTDWQ2');
+    </script>
+
+    <!-- Meta Pixel Code (Conditional on User Cookie Consent) -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    // Revoke tracking until user explicitly accepts cookies
+    if (!window._ibs_has_marketing_consent) {
+        fbq('consent', 'revoke');
+    } else {
+        fbq('consent', 'grant');
+        fbq('track', 'PageView');
+        window._ibs_fbq_pageview_tracked = true;
+    }
+    fbq('init', '1107839165024404');
+
+    // Auto-track WhatsApp, Phone, and Lead Clicks for Meta Ads Retargeting ONLY if marketing consent is active
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp"]').forEach(function(el) {
+            el.addEventListener('click', function() {
+                if (typeof fbq === 'function' && window._ibs_has_marketing_consent) {
+                    fbq('track', 'Contact', { content_name: 'WhatsApp Click' });
+                    fbq('track', 'Lead', { content_name: 'WhatsApp Lead' });
+                }
+            });
+        });
+        document.querySelectorAll('a[href^="tel:"]').forEach(function(el) {
+            el.addEventListener('click', function() {
+                if (typeof fbq === 'function' && window._ibs_has_marketing_consent) {
+                    fbq('track', 'Contact', { content_name: 'Phone Call Click' });
+                }
+            });
+        });
+        document.querySelectorAll('a[href*="surense.com"]').forEach(function(el) {
+            el.addEventListener('click', function() {
+                if (typeof fbq === 'function' && window._ibs_has_marketing_consent) {
+                    fbq('track', 'Lead', { content_name: 'Surense Portfolio Review' });
+                }
+            });
+        });
+        document.querySelectorAll('a[href*="calendar.app.google"]').forEach(function(el) {
+            el.addEventListener('click', function() {
+                if (typeof fbq === 'function' && window._ibs_has_marketing_consent) {
+                    fbq('track', 'Schedule', { content_name: 'Google Calendar Meeting' });
+                }
+            });
+        });
+    });
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1107839165024404&ev=PageView&noscript=1"
+    / alt="" aria-hidden="true"></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>סוכני IBS | הכירו את צוות הסוכנים – IBS סוכנות לביטוח ופיננסים</title>
+    <meta name="description" content="הכירו את סוכני IBS סוכנות לביטוח ופיננסים: ינון בגיזדה ורועי דתיאל. צוות מקצועי, אובייקטיבי ואמין המלווה משפחות, שכירים ומעסיקים בתכנון פנסיוני וביטוחי.">
+    <meta name="author" content="ינון בגיזדה - IBS סוכנות לביטוח ופיננסים">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.ibs.co.il/agents.html">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ibs.co.il/agents.html">
+    <meta property="og:title" content="סוכני IBS | IBS סוכנות לביטוח ופיננסים">
+    <meta property="og:description" content="הכירו את צוות הסוכנים של IBS סוכנות לביטוח ופיננסים בפתח תקווה: ינון בגיזדה ורועי דתיאל.">
+    <meta property="og:image" content="https://www.ibs.co.il/assets/logo_premium.jpg">
+    <meta property="og:locale" content="he_IL">
+
+    <!-- Favicon & Brand Icons (Google Search, Chrome & Mobile Guidelines) -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+
+    <!-- Google Fonts & Font Awesome Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #0d3b66;
+            --primary-light: #164e87;
+            --secondary-color: #f4d35e;
+            --accent-color: #00a896;
+            --accent-hover: #028072;
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Heebo', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            direction: rtl;
+            text-align: right;
+        }
+
+        /* Accessibility: Skip to Content */
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary-color);
+            color: #ffffff;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 800;
+            z-index: 10000000;
+            border-radius: 0 0 8px 8px;
+            border: 2px solid var(--secondary-color);
+            text-decoration: none;
+            transition: top 0.2s ease;
+        }
+        .skip-link:focus, .skip-link:focus-visible {
+            top: 0;
+            outline: 3px solid var(--accent-color);
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--accent-color) !important;
+            outline-offset: 3px !important;
+        }
+
+        /* Header Navigation */
+        header {
+            background-color: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1250px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.8rem 1.5rem;
+        }
+
+        .brand-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .brand-logo img {
+            height: 65px;
+            object-fit: contain;
+            margin-bottom: -10px;
+            mix-blend-mode: multiply;
+        }
+
+        .brand-logo span {
+            font-size: 0.75rem;
+            color: var(--primary-color);
+            font-weight: 800;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.2rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent-color);
+        }
+
+        /* Hero Header */
+        .page-header {
+            background: linear-gradient(135deg, #0d3b66 0%, #164e87 60%, #008b7c 100%);
+            color: white;
+            padding: 4rem 1.5rem 3.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .header-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.25);
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 1.2rem;
+            color: var(--secondary-color);
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            line-height: 1.25;
+        }
+
+        .page-header p {
+            max-width: 760px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            opacity: 0.94;
+            line-height: 1.75;
+        }
+
+        /* Main Container */
+        .content-container {
+            max-width: 1120px;
+            margin: -2.2rem auto 4rem;
+            padding: 0 1.2rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Team Intro Card */
+        .team-intro-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 2.2rem 2.5rem;
+            box-shadow: 0 12px 32px rgba(13, 59, 102, 0.08);
+            border: 1px solid var(--border-color);
+            margin-bottom: 2.5rem;
+            text-align: center;
+        }
+
+        .team-intro-card h2 {
+            color: var(--primary-color);
+            font-size: 1.7rem;
+            font-weight: 800;
+            margin-bottom: 0.9rem;
+        }
+
+        .team-intro-card p {
+            color: #334155;
+            font-size: 1.05rem;
+            max-width: 850px;
+            margin: 0 auto 0.8rem;
+            line-height: 1.8;
+        }
+
+        /* Agents Grid */
+        .agents-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .agent-card {
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 14px 36px rgba(13, 59, 102, 0.09);
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .agent-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 44px rgba(13, 59, 102, 0.14);
+        }
+
+        .agent-photo-wrap {
+            width: 100%;
+            height: 410px;
+            overflow: hidden;
+            background: #eef2f6;
+            position: relative;
+        }
+
+        .agent-photo-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
+
+        .agent-role-badge {
+            position: absolute;
+            bottom: 14px;
+            right: 14px;
+            background: rgba(13, 59, 102, 0.92);
+            color: #ffffff;
+            padding: 6px 14px;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(244, 211, 94, 0.5);
+        }
+
+        .agent-body {
+            padding: 1.8rem 2rem 2rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .agent-name {
+            color: var(--primary-color);
+            font-size: 1.65rem;
+            font-weight: 900;
+            margin-bottom: 0.25rem;
+        }
+
+        .agent-subtitle {
+            color: var(--accent-hover);
+            font-size: 0.98rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .agent-bio {
+            color: #334155;
+            font-size: 0.98rem;
+            line-height: 1.75;
+            margin-bottom: 1.2rem;
+        }
+
+        .agent-specialties {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 1.5rem 0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .agent-specialties li {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 0.93rem;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .agent-specialties li i {
+            color: var(--accent-color);
+            font-size: 1rem;
+        }
+
+        .agent-contact-box {
+            margin-top: auto;
+            padding-top: 1.2rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .agent-contact-title {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 700;
+            margin-bottom: 0.7rem;
+        }
+
+        .agent-actions {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .agent-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 18px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.92rem;
+            transition: all 0.2s;
+            flex: 1;
+            min-width: 135px;
+        }
+
+        .agent-btn-phone {
+            background: var(--primary-color);
+            color: #ffffff;
+        }
+
+        .agent-btn-phone:hover {
+            background: var(--primary-light);
+        }
+
+        .agent-btn-wa {
+            background: #25D366;
+            color: #ffffff;
+        }
+
+        .agent-btn-wa:hover {
+            background: #1ebe5b;
+        }
+
+        .agent-btn-cal {
+            background: #eff6ff;
+            color: var(--primary-color);
+            border: 1px solid #bfdbfe;
+        }
+
+        .agent-btn-cal:hover {
+            background: #dbeafe;
+        }
+
+        /* Values Grid */
+        .values-section {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 10px 30px rgba(13, 59, 102, 0.06);
+            border: 1px solid var(--border-color);
+            margin-bottom: 2.5rem;
+        }
+
+        .values-section h2 {
+            text-align: center;
+            color: var(--primary-color);
+            font-size: 1.7rem;
+            font-weight: 800;
+            margin-bottom: 1.8rem;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .value-item {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .value-item i {
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-bottom: 0.8rem;
+        }
+
+        .value-item h3 {
+            color: var(--primary-color);
+            font-size: 1.15rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .value-item p {
+            color: #475569;
+            font-size: 0.94rem;
+            line-height: 1.65;
+        }
+
+        .back-home-wrap {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1rem;
+            transition: all 0.2s;
+            box-shadow: 0 4px 15px rgba(13, 59, 102, 0.2);
+        }
+
+        .back-btn:hover {
+            background: var(--accent-color);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 900px) {
+            .agents-grid {
+                grid-template-columns: 1fr;
+            }
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 1.9rem;
+            }
+            .team-intro-card {
+                padding: 1.6rem 1.2rem;
+            }
+            .agent-photo-wrap {
+                height: 360px;
+            }
+            nav ul {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to Content Accessibility Link -->
+    <a href="#main-content" class="skip-link">דלג לתוכן המרכזי</a>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WGJH8GW"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" aria-label="מעבר לדף הבית">
+                <img src="assets/logo_premium.jpg" alt="IBS סוכנות לביטוח ופיננסים">
+                <span>סוכנות ביטוח ופיננסים</span>
+            </a>
+            <nav aria-label="ניווט ראשי">
+                <ul>
+                    <li><a href="index.html">דף הבית</a></li>
+                    <li><a href="insurance.html">ביטוח חיים ובריאות</a></li>
+                    <li><a href="invest.html">מחשבון תשואות</a></li>
+                    <li><a href="news.html">עיתון שוק ההון</a></li>
+                    <li><a href="travel.html">ביטוח נסיעות לחו"ל</a></li>
+                    <li><a href="agents.html" class="active" aria-current="page">סוכני IBS</a></li>
+                    <li><a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" rel="noopener noreferrer" style="background-color: #4285F4; color: white; padding: 6px 14px; border-radius: 20px;"><i class="fa-regular fa-calendar"></i> קבע פגישה</a></li>
+                    <li><a href="tel:0586603010" style="background-color: var(--accent-color); color: white; padding: 6px 14px; border-radius: 20px;"><i class="fa-solid fa-phone"></i> 058-660-3010</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Header -->
+    <section class="page-header">
+        <div class="header-badge">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>הפנים שמאחורי IBS סוכנות לביטוח ופיננסים</span>
+        </div>
+        <h1>סוכני IBS – הצוות המלווה אתכם</h1>
+        <p>נעים להכיר את צוות הסוכנים והמתכננים הפיננסיים של IBS. אנחנו מאמינים שמאחורי כל פוליסה, קרן פנסיה או חיסכון עומדים אנשים ומשפחות – ולכן אנו דואגים שתמיד יהיה לכם כתובת אישית, זמינה ואובייקטיבית.</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="content-container" id="main-content">
+
+        <!-- General Team Introduction -->
+        <section class="team-intro-card" aria-labelledby="team-intro-heading">
+            <h2 id="team-intro-heading">עבודה משותפת למען הביטחון הכלכלי שלכם</h2>
+            <p>
+                צוות הסוכנות ב-IBS משלב ידע מקצועי מעמיק בעולמות הביטוח, הפנסיה ושוק ההון יחד עם שירות אישי בגובה העיניים. כסוכנות עצמאית שאינה תלויה בחברת ביטוח אחת, הסוכנים שלנו פועלים אך ורק לטובת הלקוח – החל מבדיקה יסודית של התיק הקיים ואיתור כפילויות, דרך התאמת כיסויים ומסלולי השקעה, ועד ליווי צמוד ומסור ברגע האמת מול חברות הביטוח.
+            </p>
+        </section>
+
+        <!-- Agents Cards -->
+        <section class="agents-grid" aria-label="סוכני הסוכנות">
+
+            <!-- Agent 1: Inon Bagizda -->
+            <article class="agent-card">
+                <div class="agent-photo-wrap">
+                    <img src="assets/agent-inon.jpg" alt="ינון בגיזדה - מייסד וסוכן ביטוח ב-IBS סוכנות לביטוח ופיננסים">
+                    <span class="agent-role-badge">מייסד הסוכנות וסוכן ביטוח מורשה</span>
+                </div>
+                <div class="agent-body">
+                    <h2 class="agent-name">ינון בגיזדה</h2>
+                    <div class="agent-subtitle">בעלים ומייסד | סוכן ביטוח פנסיוני וכללי מורשה (רישיון L-00136004)</div>
+                    <p class="agent-bio">
+                        מייסד IBS סוכנות לביטוח ופיננסים. בעל ניסיון רב בניהול תיקי ביטוח ופיננסים למשפחות, שכירים, עצמאים ומעסיקים. מוביל את הסוכנות מתוך שליחות ברורה: להפוך את עולם הביטוח והפנסיה לפשוט, שקוף ומשתלם עבור כל לקוח, תוך שמירה בלתי מתפשרת על האינטרסים שלו מול הגופים המוסדיים.
+                    </p>
+                    <ul class="agent-specialties">
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> תכנון פנסיוני והוזלת דמי ניהול</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> בדיקת הר הביטוח וביטול כפילויות</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> ביטוחי חיים, בריאות, משכנתא ומעסיקים</li>
+                    </ul>
+                    <div class="agent-contact-box">
+                        <div class="agent-contact-title">יצירת קשר דרך הסוכנות:</div>
+                        <div class="agent-actions">
+                            <a href="tel:0586603010" class="agent-btn agent-btn-phone" aria-label="התקשר לינון בגיזדה בטלפון הסוכנות">
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i> 058-660-3010
+                            </a>
+                            <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%95%D7%97%D7%97%20%D7%A2%D7%9D%20%D7%99%D7%A0%D7%95%D7%9F%20%D7%91%D7%92%D7%99%D7%96%D7%93%D7%94%20%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%95%D7%AA%20IBS" target="_blank" rel="noopener noreferrer" class="agent-btn agent-btn-wa" aria-label="שלח הודעת וואטסאפ לינון בגיזדה">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> וואטסאפ
+                            </a>
+                            <a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" rel="noopener noreferrer" class="agent-btn agent-btn-cal" aria-label="קבע פגישה עם צוות IBS">
+                                <i class="fa-regular fa-calendar" aria-hidden="true"></i> קבע פגישה
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Agent 2: Roi Datiel -->
+            <article class="agent-card">
+                <div class="agent-photo-wrap">
+                    <img src="assets/agent-roi.jpg" alt="רועי דתיאל - סוכן ביטוח בצוות IBS סוכנות לביטוח ופיננסים">
+                    <span class="agent-role-badge">סוכן בצוות IBS</span>
+                </div>
+                <div class="agent-body">
+                    <h2 class="agent-name">רועי דתיאל</h2>
+                    <div class="agent-subtitle">סוכן ביטוח וליווי פיננסי | צוות IBS סוכנות לביטוח ופיננסים</div>
+                    <p class="agent-bio">
+                        חלק מצוות הסוכנים של IBS המלווה לקוחות פרטיים ומשפחות בבניית מעטפת ביטוחית ופיננסית מדויקת. דוגל בשירות אישי, סבלנות וזמינות מלאה – כדי שכל מבוטח יבין בדיוק על מה הוא משלם, יקבל את הכיסוי הנכון לו ביותר, וירגיש שיש על מי לסמוך בכל שאלה ובכל שלב בחיים.
+                    </p>
+                    <ul class="agent-specialties">
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> ליווי אישי וסדר מלא בתיק הביטוחי</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> התאמת ביטוחי בריאות, חיים ואובדן כושר עבודה</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> שירות זמין ומעקב שוטף מול חברות הביטוח</li>
+                    </ul>
+                    <div class="agent-contact-box">
+                        <div class="agent-contact-title">יצירת קשר דרך הסוכנות:</div>
+                        <div class="agent-actions">
+                            <a href="tel:0586603010" class="agent-btn agent-btn-phone" aria-label="התקשר לרועי דתיאל בטלפון הסוכנות">
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i> 058-660-3010
+                            </a>
+                            <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%95%D7%97%D7%97%20%D7%A2%D7%9D%20%D7%A8%D7%95%D7%A2%D7%99%20%D7%93%D7%AA%D7%99%D7%90%D7%9C%20%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%95%D7%AA%20IBS" target="_blank" rel="noopener noreferrer" class="agent-btn agent-btn-wa" aria-label="שלח הודעת וואטסאפ לרועי דתיאל">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> וואטסאפ
+                            </a>
+                            <a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" rel="noopener noreferrer" class="agent-btn agent-btn-cal" aria-label="קבע פגישה עם צוות IBS">
+                                <i class="fa-regular fa-calendar" aria-hidden="true"></i> קבע פגישה
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- Values Section -->
+        <section class="values-section" aria-labelledby="values-heading">
+            <h2 id="values-heading">למה הלקוחות שלנו בוחרים בצוות IBS?</h2>
+            <div class="values-grid">
+                <div class="value-item">
+                    <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                    <h3>אובייקטיביות מלאה</h3>
+                    <p>עבודה מול כל חברות הביטוח ובתי ההשקעות בישראל, ללא מחויבות לגוף אחד – הבחירה נעשית רק לפי מה שמשתלם עבורכם.</p>
+                </div>
+                <div class="value-item">
+                    <i class="fa-solid fa-handshake-angle" aria-hidden="true"></i>
+                    <h3>ליווי אישי ברגע האמת</h3>
+                    <p>כשיש תביעה או אירוע רפואי, אתם לא נלחמים לבד מול מוקדים. הסוכנים שלנו מנהלים את התהליך מול חברת הביטוח עד למימוש מלא.</p>
+                </div>
+                <div class="value-item">
+                    <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+                    <h3>בקרה ושקיפות שוטפת</h3>
+                    <p>בדיקות תקופתיות של דמי הניהול, המסלולים והכיסויים – כדי שהתיק שלכם יישאר מעודכן ויעיל לאורך כל שלבי החיים.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="back-home-wrap">
+            <a href="index.html" class="back-btn">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
+                <span>חזרה לדף הבית</span>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Accessibility Modal (IS 5568 / WCAG 2.1 AA Compliant) -->
+    <div class="modal-overlay" id="accessibilityModal" role="dialog" aria-modal="true" aria-labelledby="acc-title" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(13, 37, 66, 0.75); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); z-index: 999999; align-items: center; justify-content: center; padding: 1rem; box-sizing: border-box; cursor: pointer;">
+        <div class="modal-content" style="position: relative; max-width: 650px; width: 90%; max-height: 85vh; overflow-y: auto; background: #ffffff; border-radius: 16px; padding: 2rem; box-shadow: 0 20px 40px rgba(0,0,0,0.25); text-align: right; direction: rtl; font-family: 'Heebo', system-ui, -apple-system, sans-serif; cursor: default;">
+            <button type="button" class="close-modal" aria-label="סגור הצהרת נגישות" onclick="closeAccessibilityModal()" style="position: absolute; top: 1rem; left: 1rem; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; color: #1e293b; cursor: pointer; transition: all 0.2s ease;">&times;</button>
+            <h2 id="acc-title" style="margin-top: 0; margin-bottom: 1rem; color: #0d3b66; font-size: 1.6rem; font-weight: 800; display: flex; align-items: center; gap: 8px;">
+                <i class="fa-solid fa-universal-access" style="color: #00a896;" aria-hidden="true"></i>
+                <span>הצהרת נגישות</span>
+            </h2>
+            <p style="font-size: 0.95rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+                אנו ב-<strong>ינון בגיזדה - IBS סוכנות לביטוח ופיננסים</strong> רואים חשיבות עליונה במתן שירות שוויוני, מכבד, נגיש ומקצועי לכלל הציבור, לרבות אנשים עם מוגבלויות, בהתאם להוראות <strong>חוק שוויון זכויות לאנשים עם מוגבלות, תשנ"ח-1998</strong> ותקנות הנגישות.
+            </p>
+
+            <h3 style="font-size: 1.15rem; color: #0d3b66; margin: 1.2rem 0 0.5rem 0; font-weight: 700;">עמידה בתקנים והתאמות נגישות באתר</h3>
+            <p style="font-size: 0.92rem; color: #334155; line-height: 1.6; margin-bottom: 0.8rem;">
+                אתר אינטרנט זה עומד בדרישות תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, בהתאם ל<strong>תקן הישראלי ת"י 5568</strong> ולהנחיות הבינלאומיות <strong>WCAG 2.1 ברמת AA</strong>.
+            </p>
+            <ul style="padding-right: 1.2rem; font-size: 0.92rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+                <li><strong>ניווט מקלדת מלא:</strong> תמיכה מלאה בניווט באמצעות Tab, Shift+Tab, מקשי חיצים ו-Enter.</li>
+                <li><strong>קישור דילוג לתוכן:</strong> קישור מהיר בראש הדף למעבר ישיר לתוכן המרכזי.</li>
+                <li><strong>היררכיית כותרות ותגיות סמנטיות:</strong> מבנה HTML סמנטי, תגיות ARIA והיררכיית כותרות מסודרת.</li>
+                <li><strong>טקסט חלופי:</strong> תיאור תמונות (alt text) משמעותי לקוראי מסך.</li>
+                <li><strong>ניגודיות צבעים והדגשת פוקוס:</strong> עמידה ביחסי ניגודיות מחמירים ואינדיקטור פוקוס ברור (:focus-visible).</li>
+            </ul>
+
+            <h3 style="font-size: 1.15rem; color: #0d3b66; margin: 1.2rem 0 0.5rem 0; font-weight: 700;">הסדרי נגישות פיזיים במשרד הסוכנות</h3>
+            <p style="font-size: 0.92rem; color: #334155; line-height: 1.6; margin-bottom: 0.5rem;">
+                <strong>כתובת המשרד:</strong> רחוב בן ציון גליס 18, פתח תקווה.
+            </p>
+            <ul style="padding-right: 1.2rem; font-size: 0.92rem; color: #334155; line-height: 1.7; margin-bottom: 1rem;">
+                <li><strong>חניית נכים:</strong> קיימות חניות נכים מוסדרות ומסומנות בחניון הבניין בקרבת הכניסה.</li>
+                <li><strong>דרכי גישה:</strong> כניסה רציפה, מישורית ומפולסת ללא מדרגות מהחניון ומהמדרכה.</li>
+                <li><strong>מעליות:</strong> מעליות נגישות ומרווחות עם לחצני ברייל ומערכת כריזה קולית.</li>
+                <li><strong>שירותי נכים:</strong> שירותי נכים תקניים ונגישים ממוקמים בקומה.</li>
+                <li><strong>מעברים ודלתות:</strong> פתחי דלתות ומעברים רחבים המותאמים למעבר כיסאות גלגלים.</li>
+                <li><strong>חיות שירות:</strong> כניסה מותרת ומבורכת עם חיות שירות וכלבי נחייה.</li>
+            </ul>
+
+            <h3 style="font-size: 1.15rem; color: #0d3b66; margin: 1.2rem 0 0.5rem 0; font-weight: 700;">פרטי רכז הנגישות ופניות בנושא</h3>
+            <p style="font-size: 0.92rem; color: #334155; line-height: 1.6; margin-bottom: 0.5rem;">
+                אם במהלך הגלישה באתר או בביקור במשרד נתקלתם בקושי בנגישות או שיש לכם הצעה לשיפור, נשמח לעמוד לרשותכם:
+            </p>
+            <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1rem; font-size: 0.92rem; color: #1e293b; line-height: 1.6; margin-bottom: 1rem;">
+                <div><strong>רכז הנגישות:</strong> ינון בגיזדה</div>
+                <div><strong>טלפון ישיר / וואטסאפ:</strong> <a href="tel:0586603010" style="color: #00a896; text-decoration: underline; font-weight: 600;">058-660-3010</a></div>
+                <div><strong>דוא"ל לפניות נגישות:</strong> <a href="mailto:inon@ibs.co.il" style="color: #00a896; text-decoration: underline; font-weight: 600;">inon@ibs.co.il</a></div>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 0.8rem; margin-top: 1rem;">
+                <span style="font-size: 0.8rem; color: #64748b;">תאריך עדכון אחרון: 12.11.2026</span>
+                <button type="button" onclick="closeAccessibilityModal()" style="background: #0d3b66; color: white; border: none; padding: 6px 16px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600;">סגור</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openAccessibilityModal() {
+            var modal = document.getElementById('accessibilityModal');
+            if (modal) {
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+        function closeAccessibilityModal() {
+            var modal = document.getElementById('accessibilityModal');
+            if (modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = '';
+            }
+        }
+        document.addEventListener('click', function(e) {
+            var accModal = document.getElementById('accessibilityModal');
+            if (accModal && e.target === accModal) {
+                closeAccessibilityModal();
+            }
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeAccessibilityModal();
+            }
+        });
+    </script>
+
+    <!-- Global Footer -->
+    <footer style="position: relative; z-index: 100; background: #0d3b66; color: #ffffff; padding: 2.5rem 1rem 1.8rem; text-align: center; font-family: 'Heebo', system-ui, -apple-system, sans-serif;">
+        <div style="max-width: 1100px; margin: 0 auto; line-height: 1.7; font-size: 0.95rem;">
+            <p style="margin: 0 0 0.5rem 0; font-weight: 700; font-size: 1.05rem;">
+                ינון בגיזדה - IBS סוכנות לביטוח ופיננסים | מספר רישיון סוכן ביטוח (רשות שוק ההון): L-00136004 | ת.ז. / עוסק מורשה: 204700926
+            </p>
+            <p style="margin: 0 0 0.8rem 0; color: rgba(255, 255, 255, 0.85); font-size: 0.9rem;">
+                כתובתנו: רחוב בן ציון גליס 18, פתח תקווה | טלפון: <a href="tel:0586603010" style="color: #ffffff; text-decoration: underline;">058-660-3010</a> | דוא"ל: <a href="mailto:inon@ibs.co.il" style="color: #ffffff; text-decoration: underline;">inon@ibs.co.il</a>
+            </p>
+            <p style="font-size: 0.8rem; color: rgba(255, 255, 255, 0.7); max-width: 900px; margin: 0 auto 1.2rem auto; line-height: 1.5; border-top: 1px solid rgba(255, 255, 255, 0.15); border-bottom: 1px solid rgba(255, 255, 255, 0.15); padding: 0.7rem 0;">
+                <strong>הבהרה משפטית ודיסקליימר רגולטורי:</strong> המידע, התכנים, הכתבות והמחשבונים המופיעים באתר מוצגים כמידע כללי ואינפורמטיבי בלבד, ואינם מהווים ייעוץ פנסיוני, שיווק פנסיוני, ייעוץ השקעות או תחליף לייעוץ/שיווק אישי המותאם לצורכי הלקוח בהתאם להוראות הדין.
+            </p>
+            <div style="font-size: 0.88rem; color: rgba(255, 255, 255, 0.9); display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; align-items: center;">
+                <span>&copy; 2026 IBS סוכנות לביטוח ופיננסים. כל הזכויות שמורות.</span>
+                <span aria-hidden="true" style="opacity: 0.5;">|</span>
+                <a href="privacy.html" style="color: #ffffff; text-decoration: underline; padding: 4px 6px;">מדיניות פרטיות</a>
+                <span aria-hidden="true" style="opacity: 0.5;">|</span>
+                <a href="terms.html" style="color: #ffffff; text-decoration: underline; padding: 4px 6px;">תנאי שימוש</a>
+                <span aria-hidden="true" style="opacity: 0.5;">|</span>
+                <button type="button" class="ibs-open-cookie-settings" onclick="if(window.openCookieSettings){window.openCookieSettings();}else{location.href='privacy.html#cookies';}" style="background: none; border: none; color: #ffffff; text-decoration: underline; cursor: pointer; font-size: inherit; font-family: inherit; padding: 4px 6px;">הגדרות עוגיות</button>
+                <span aria-hidden="true" style="opacity: 0.5;">|</span>
+                <button type="button" onclick="openAccessibilityModal()" style="background: none; border: none; color: #ffffff; text-decoration: underline; cursor: pointer; font-size: inherit; font-family: inherit; padding: 4px 6px;">הצהרת נגישות</button>
+                <span aria-hidden="true" style="opacity: 0.5;">|</span>
+                <a href="index.html" style="color: #ffffff; text-decoration: underline; padding: 4px 6px;">דף הבית</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent Banner Script -->
+    <script src="assets/cookie-consent.js" defer></script>
+</body>
+</html>

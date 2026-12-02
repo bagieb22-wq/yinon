@@ -31,6 +31,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.ibs.co.il/agents.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.ibs.co.il/privacy.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
