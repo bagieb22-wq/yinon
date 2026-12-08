@@ -1,26 +1,26 @@
 {
   "source": "כלכליסט - שוק ההון (Calcalist Market)",
   "source_url": "https://www.calcalist.co.il/market",
-  "last_updated": "2026-12-07T14:58:25.487Z",
-  "formatted_updated": "יום שני, 7 בדצמבר 2026 בשעה 14:58",
+  "last_updated": "2026-12-08T04:54:46.015Z",
+  "formatted_updated": "יום שלישי, 8 בדצמבר 2026 בשעה 04:54",
   "breaking_news": [
+    "כך הפכו עסקאות הסקנדרי למנוע המרכזי של שוק ההון סיכון - כלכליסט",
     "פיקדון או קרן כספית - מה מתאים לכסף שיידרש בקרוב - כלכליסט",
     "מי משלם יותר על פיקדון - כך משווים ריבית בין הבנקים - כלכליסט",
-    "כך הפכו עסקאות הסקנדרי למנוע המרכזי של שוק ההון סיכון - כלכליסט",
-    "אחרי ההמרה: בכירי מיטב מכרו מניות ב-38.3 מיליון שקל - כלכליסט",
+    "אחרי מכירת מניות הנוסע המתמיד לאל על, הפניקס תמשוך מגמא את התגמול כדיבידנד - כלכליסט",
     "רגע לפני ההעלאה הצפויה בריבית, טראמפ תוקף: \"צריכים הפחתה עצומה\" - כלכליסט",
+    "אחרי ההמרה: בכירי מיטב מכרו מניות ב-38.3 מיליון שקל - כלכליסט",
     "ממנכ\"לית לשרת התחבורה: קרן טרנר צפויה לחזור למשרד שממנו הודחה – ואלה האתגרים שמחכים לה - כלכליסט",
-    "אחרי מכירת מניות הנוסע המתמיד לאל על, הפניקס תמשוך מג��א את התגמול כדיבידנד - כלכליסט",
     "באוצר שוב שוקלים: לאחד את רשות ניירות ערך ורשות שוק ההון - כלכליסט",
-    "מנהל מחלקת קופות הגמל לשעבר ברשות שוק ההון מבקש לקצר את תקופת הצינון – ולהצטרף למגדל - כלכליסט",
-    "קרן ההון סיכון סייברסטארטס גייסה 460 מיליון דולר לשתי קרנות המשך - כלכליסט"
+    "קרן ההון סיכון סייברסטארטס גייסה 460 מיליון דולר לשתי קרנות המשך - כלכליסט",
+    "לאומי פרטנרס וכלל ביטוח במשא ומתן מתקדם להשקעת ענק בתנובה - כלכליסט"
   ],
   "lead_story": {
-    "title": "פיקדון או קרן כספית - מה מתאים לכסף שיידרש בקרוב - כלכליסט",
-    "summary": "פיקדון או קרן כספית - מה מתאים לכסף שיידרש בקרוב כלכליסט",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvejRWT2d0djlRSDdmNkVLLWJmY29FTTA2elRrR1I4SWNySTB1d2dwMnhYMXpjMjgzOTctNkJIMDRFSUhtV2loOExoY3JKaDZ3UWRvSFR6VUZkQQ?oc=5",
-    "date": "Mon, 07 Dec 2026 12:04:00 GMT",
-    "formattedDate": "לפני כ-2 שעות",
+    "title": "כך הפכו עסקאות הסקנדרי למנוע המרכזי של שוק ההון סיכון - כלכליסט",
+    "summary": "כך הפכו עסקאות הסקנדרי למנוע המרכזי של שוק ההון סיכון כלכליסט",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCN3FlWDR1bk1oY3lhOTFzZUZBSmVqeTFnUUV5eTlCbWswVVNOemZadTV1RHRsZDlRMFhrZ3VHclJ2QjBZZU9FV19CMjVCMEEyczhmd1hxMm1sdTRMSy13bzExaXRIYlZZOUZN?oc=5",
+    "date": "Mon, 07 Dec 2026 04:45:00 GMT",
+    "formattedDate": "7.12.2026",
     "category": "כלכליסט | שוק ההון והבורסה",
     "categoryKey": "wallstreet",
     "badgeColor": "#dc2626",
@@ -28,29 +28,51 @@
   },
   "side_stories": [
     {
+      "title": "פיקדון או קרן כספית - מה מתאים לכסף שיידרש בקרוב - כלכליסט",
+      "summary": "פיקדון או קרן כספית - מה מתאים לכסף שיידרש בקרוב כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvejRWT2d0djlRSDdmNkVLLWJmY29FTTA2elRrR1I4SWNySTB1d2dwMnhYMXpjMjgzOTctNkJIMDRFSUhtV2loOExoY3JKaDZ3UWRvSFR6VUZkQQ?oc=5",
+      "date": "Mon, 07 Dec 2026 12:04:00 GMT",
+      "formattedDate": "לפני כ-16 שעות",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
       "title": "מי משלם יותר על פיקדון - כך משווים ריבית בין הבנקים - כלכליסט",
       "summary": "מי משלם יותר על פיקדון - כך משווים ריבית בין הבנקים כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zaF9mazdyc0R3N1lBVGpueHlkVVZuQnRBWE5PN19WSUlETVNyNzBlYnhBSVVHYWZMaW5DdE95YmF3MTF4QzR5bXJTQ3ZaX21jcGRQTnRTS3llUQ?oc=5",
       "date": "Mon, 07 Dec 2026 11:56:00 GMT",
-      "formattedDate": "לפני כ-3 שעות",
+      "formattedDate": "לפני כ-16 שעות",
+      "category": "כלכליסט | מאקרו וריבית",
+      "categoryKey": "macro",
+      "badgeColor": "#b45309",
+      "source": "כלכליסט"
+    }
+  ],
+  "articles": [
+    {
+      "title": "אחרי מכירת מניות הנוסע המתמיד לאל על, הפניקס תמשוך מגמא את התגמול כדיבידנד - כלכליסט",
+      "summary": "אחרי מכירת מניות הנוסע המתמיד לאל על, הפניקס תמשוך מגמא את התגמול כדיבידנד כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BNzVyb2J2T1VrRWNSSTczMGhxU2RXeWFQR1ktb2Q4UzNuMk1qdzlJajAzaGk0cldJRW5aMDF3NUZmQl95SldGM253X2JiTWRjSFQyLURndFdLQUs0Y1JLXzZhVQ?oc=5",
+      "date": "Mon, 07 Dec 2026 04:20:00 GMT",
+      "formattedDate": "7.12.2026",
+      "category": "כלכליסט | פנסיה וחיסכון",
+      "categoryKey": "pension",
+      "badgeColor": "#059669",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "רגע לפני ההעלאה הצפויה בריבית, טראמפ תוקף: \"צריכים הפחתה עצומה\" - כלכליסט",
+      "summary": "רגע לפני ההעלאה הצפויה בריבית, טראמפ תוקף: \"צריכים הפחתה עצומה\" כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5YlctemRKRW5Eb2w5UXJfcm5mY3d1S2laSmRQWFlPZjF3RElnMXhwS1R4MlQ0aGNEaFpUQWcwX0ppVHVwRW5jSV9Od2tRLWtxWTUyVnAyZEZneDVBN3I3aDdxMWJsTmE0Z0E?oc=5",
+      "date": "Mon, 07 Dec 2026 10:56:00 GMT",
+      "formattedDate": "לפני כ-17 שעות",
       "category": "כלכליסט | מאקרו וריבית",
       "categoryKey": "macro",
       "badgeColor": "#b45309",
       "source": "כלכליסט"
     },
-    {
-      "title": "כך הפכו עסקאות הסקנדרי למנוע המרכזי של שוק ההון סיכון - כלכליסט",
-      "summary": "כך הפכו עסקאות הסקנדרי למנוע המרכזי של שוק ההון סיכון כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCN3FlWDR1bk1oY3lhOTFzZUZBSmVqeTFnUUV5eTlCbWswVVNOemZadTV1RHRsZDlRMFhrZ3VHclJ2QjBZZU9FV19CMjVCMEEyczhmd1hxMm1sdTRMSy13bzExaXRIYlZZOUZN?oc=5",
-      "date": "Mon, 07 Dec 2026 04:45:00 GMT",
-      "formattedDate": "לפני כ-10 שעות",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    }
-  ],
-  "articles": [
     {
       "title": "אחרי ההמרה: בכירי מיטב מכרו מניות ב-38.3 מיליון שקל - כלכליסט",
       "summary": "אחרי ההמרה: בכירי מיטב מכרו מניות ב-38.3 מיליון שקל כלכליסט",
@@ -60,17 +82,6 @@
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "רגע לפני ההעלאה הצפויה בריבית, טראמפ תוקף: \"צריכים הפחתה עצומה\" - כלכליסט",
-      "summary": "רגע לפני ההעלאה הצפויה בריבית, טראמפ תוקף: \"צריכים הפחתה עצומה\" כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5YlctemRKRW5Eb2w5UXJfcm5mY3d1S2laSmRQWFlPZjF3RElnMXhwS1R4MlQ0aGNEaFpUQWcwX0ppVHVwRW5jSV9Od2tRLWtxWTUyVnAyZEZneDVBN3I3aDdxMWJsTmE0Z0E?oc=5",
-      "date": "Mon, 07 Dec 2026 10:56:00 GMT",
-      "formattedDate": "לפני כ-4 שעות",
-      "category": "כלכליסט | מאקרו וריבית",
-      "categoryKey": "macro",
-      "badgeColor": "#b45309",
       "source": "כלכליסט"
     },
     {
@@ -85,17 +96,6 @@
       "source": "כלכליסט"
     },
     {
-      "title": "אחרי מכירת מניות הנוסע המתמיד לאל על, הפניקס תמשוך מג��א את התגמול כדיבידנד - כלכליסט",
-      "summary": "אחרי מכירת מניות הנוסע המתמיד לאל על, הפניקס תמשוך מגמא את התגמול כדיבידנד כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BNzVyb2J2T1VrRWNSSTczMGhxU2RXeWFQR1ktb2Q4UzNuMk1qdzlJajAzaGk0cldJRW5aMDF3NUZmQl95SldGM253X2JiTWRjSFQyLURndFdLQUs0Y1JLXzZhVQ?oc=5",
-      "date": "Mon, 07 Dec 2026 04:20:00 GMT",
-      "formattedDate": "לפני כ-10 שעות",
-      "category": "כלכליסט | פנסיה וחיסכון",
-      "categoryKey": "pension",
-      "badgeColor": "#059669",
-      "source": "כלכליסט"
-    },
-    {
       "title": "באוצר שוב שוקלים: לאחד את רשות ניירות ערך ורשות שוק ההון - כלכליסט",
       "summary": "באוצר שוב שוקלים: לאחד את רשות ניירות ערך ורשות שוק ההון כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MaFFDNFVQZXZaMlVBUXF0Z0dYYTd0Mjd4LWpwOU5veW1YdEVxdVMzLW1GUDJXZlR1NUZjZnIzNHZjXzdhMDB5RzJNVmYwR1psQWg2bUxSTE83UE04SGh3RlhUUQ?oc=5",
@@ -104,17 +104,6 @@
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "מנהל מחלקת קופות הגמל לשעבר ברשות שוק ההון מבקש לקצר את תקופת הצינון – ולהצטרף למגדל - כלכליסט",
-      "summary": "מנהל מחלקת קופות הגמל לשעבר ברשות שוק ההון מבקש לקצר את תקופת הצינון – ולהצטרף למגדל כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRNlVmUXJZdDlJNy0wcEc0enRKOXlEWWxKSDlyLUZMMm5GWFU5YlIyOVVfZncza0otRTFiOFU3dlJLeFhZdk9LaWFZNlRYYXdBWm1nTXByRThTbldjeklNcXdDNA?oc=5",
-      "date": "Sun, 06 Dec 2026 07:15:00 GMT",
-      "formattedDate": "6.12.2026",
-      "category": "כלכליסט | פנסיה וחיסכון",
-      "categoryKey": "pension",
-      "badgeColor": "#059669",
       "source": "כלכליסט"
     },
     {
@@ -140,69 +129,14 @@
       "source": "כלכליסט"
     },
     {
-      "title": "הצפי להעלאת ריבית בארה\"ב: הדולר נסחר סביב ל-3.27 ש'; בשיא של 21 חודשים בעולם - כלכליסט",
-      "summary": "הצפי להעלאת ריבית בארה\"ב: הדולר נסחר סביב ל-3.27 ש'; בשיא של 21 חודשים בעולם כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5SjQ0ekVEZEZvWmpvNnJfdko3ZG4yMHA0bGQtWFFibnc1NVpOSVFTOTVvZ2x6U3JWd0twRHlNYldJNUFJdUROMklXMlE4MTMzZXdnenBLRVgyZUN2V01rODNzUQ?oc=5",
-      "date": "Fri, 04 Dec 2026 13:42:00 GMT",
-      "formattedDate": "4.12.2026",
-      "category": "כלכליסט | וול סטריט ומדדים",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#0284c7",
-      "source": "כלכליסט"
-    },
-    {
       "title": "\"לא רחוק היום שבו סוכני AI יטפלו בתביעות ביטוח מקצה לקצה\" - כלכליסט",
       "summary": "\"לא רחוק היום שבו סוכני AI יטפלו בתביעות ביטוח מקצה לקצה\" כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YSTFjWnJ6SHp5eWtIeFBDQldYQ1k0V3duQ210WTVwQkt2T05KT21Ib2FERnE0YUpNXzZpNjV3ZHVGeENMTU1NMVFObm5NZHZvWFZORGowRkJENDh0YmVELVhxNmJwLWZpMUE?oc=5",
       "date": "Mon, 07 Dec 2026 11:17:00 GMT",
-      "formattedDate": "לפני כ-3 שעות",
+      "formattedDate": "לפני כ-17 שעות",
       "category": "כלכליסט | פנסיה וחיסכון",
       "categoryKey": "pension",
       "badgeColor": "#059669",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "מהפכת המדדים בבורסה: 13 מיליארד שקל יחליפו ידיים - כלכליסט",
-      "summary": "מהפכת המדדים בבורסה: 13 מיליארד שקל יחליפו ידיים כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSWw3cTJGUWZ5bHZIalAtdXR4QnZsX2JYUExwNEx2LWR1d1hOem5HNXNuOVhXSHdYbzBxVDZUMkppNlNROGpRQjZOWGtsSUpZVVFrcmRQR0ViQUpYemFRWkRaOA?oc=5",
-      "date": "Sun, 29 Nov 2026 10:05:00 GMT",
-      "formattedDate": "29.11.2026",
-      "category": "כלכליסט | מאקרו וריבית",
-      "categoryKey": "macro",
-      "badgeColor": "#b45309",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "שוק ההון נערך ליום שאחרי - איפה ישקיעו את הכסף של 2027 - כלכליסט",
-      "summary": "שוק ההון נערך ליום שאחרי - איפה ישקיעו את הכסף של 2027 כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyb2VHaDZLNTM0ZjJsVGpaVkdyV3hfS1pHVFp5dEdTQWtJbXd5cVRGYWh1LUs4MGVPNnpraGxSc2h5MkgtVGJ3V3lYNmZoVFRkSkkwVGp5ZUFvdw?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "formattedDate": "25.11.2026",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "מה בודקים כשמשווי�� בין תוכניות חיסכון בבנק - כלכליסט",
-      "summary": "מה בודקים כשמשווים בין תוכניות חיסכון בבנק כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWl96R2NSS29lQWtfU0ZEekhRbGM0R25qeGVqdzZfUWxNSDhRUmtmZVRHaGNmTHhiUmdKTTNVUkYwZ0liNXhlRlczUlZndlZDdkNsaV9VQ3ZuSnM?oc=5",
-      "date": "Mon, 07 Dec 2026 09:58:00 GMT",
-      "formattedDate": "לפני כ-5 שעות",
-      "category": "כלכליסט | פנסיה וחיסכון",
-      "categoryKey": "pension",
-      "badgeColor": "#059669",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "כך איבד יוצא 8200 כמעט 60 אלף דולר בהונאת הרצת מניות - כלכליסט",
-      "summary": "כך איבד יוצא 8200 כמעט 60 אלף דולר בהונאת הרצת מניות כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kQ1o2OWQ5SG9EV3kzdjFRNmZyUDczbTBNczRCbllaSk10VFB5akl3ZUZWbXpHSzQxUVVYUll1cWhrWkg5WUFlYlNrOE9BZ1p1WlNLYnJjNVF0b3Zrbk02SUZpbw?oc=5",
-      "date": "Thu, 03 Dec 2026 11:58:00 GMT",
-      "formattedDate": "3.12.2026",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
       "source": "כלכליסט"
     },
     {
@@ -217,18 +151,73 @@
       "source": "כלכליסט"
     },
     {
+      "title": "מה בודקים כשמשווים בין תוכניות חיסכון בבנק - כלכליסט",
+      "summary": "מה בודקים כשמשווים בין תוכניות חיסכון בבנק כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWl96R2NSS29lQWtfU0ZEekhRbGM0R25qeGVqdzZfUWxNSDhRUmtmZVRHaGNmTHhiUmdKTTNVUkYwZ0liNXhlRlczUlZndlZDdkNsaV9VQ3ZuSnM?oc=5",
+      "date": "Mon, 07 Dec 2026 09:58:00 GMT",
+      "formattedDate": "לפני כ-18 שעות",
+      "category": "כלכליסט | פנסיה וחיסכון",
+      "categoryKey": "pension",
+      "badgeColor": "#059669",
+      "source": "כלכליסט"
+    },
+    {
       "title": "\"אני אוהב ספגטי, אבל לא בפיקוח\": הנגיד עוקץ את היוזמה לאיחוד רשות ני\"ע ורשות שוק ההון - כלכליסט",
       "summary": "\"אני אוהב ספגטי, אבל לא בפיקוח\": הנגיד עוקץ את היוזמה לאיחוד רשות ני\"ע ורשות שוק ההון כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QQzUzY28ySWZXVXh0NzJZdVBlRkx1RXk5QlVVMEgxLXdSdXdma091UGV3OUpLU204NkVwbm9mekZiTlBnWUhwUi1TX2d4cE5LQnhsZ09WdXI3VXU1MVREU1ItZi1STUZn?oc=5",
       "date": "Mon, 07 Dec 2026 08:14:00 GMT",
-      "formattedDate": "לפני כ-6 שעות",
+      "formattedDate": "לפני כ-20 שעות",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
       "source": "כלכליסט"
     },
     {
-      "title": "עסקה שנייה תוך שבוע: מנור אוורגרין רוכשת 50% מהחברה הביטחונית בי.אל ב-400 מיליון שקל - כלכליסט",
+      "title": "הצפי להעלאת ריבית בארה\"ב: הדולר נסחר סביב ל-3.27 ש'; בשיא של 21 חודשים בעולם - כלכליסט",
+      "summary": "הצפי להעלאת ריבית בארה\"ב: הדולר נסחר סביב ל-3.27 ש'; בשיא של 21 חודשים בעולם כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5SjQ0ekVEZEZvWmpvNnJfdko3ZG4yMHA0bGQtWFFibnc1NVpOSVFTOTVvZ2x6U3JWd0twRHlNYldJNUFJdUROMklXMlE4MTMzZXdnenBLRVgyZUN2V01rODNzUQ?oc=5",
+      "date": "Fri, 04 Dec 2026 13:42:00 GMT",
+      "formattedDate": "4.12.2026",
+      "category": "כלכליסט | וול סטריט ומדדים",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#0284c7",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "שוק ההון נערך ליום שאחרי - איפה ישקיעו את הכסף של 2027 - כלכליסט",
+      "summary": "שוק ההון נערך ליום שאחרי - איפה ישקיעו את הכסף של 2027 כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyb2VHaDZLNTM0ZjJsVGpaVkdyV3hfS1pHVFp5dEdTQWtJbXd5cVRGYWh1LUs4MGVPNnpraGxSc2h5MkgtVGJ3V3lYNmZoVFRkSkkwVGp5ZUFvdw?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "formattedDate": "25.11.2026",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "כך איבד יוצא 8200 כמעט 60 אלף דולר בהונאת הרצת מניות - כלכליסט",
+      "summary": "כך איבד יוצא 8200 כמעט 60 אלף דולר בהונאת הרצת מניות כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kQ1o2OWQ5SG9EV3kzdjFRNmZyUDczbTBNczRCbllaSk10VFB5akl3ZUZWbXpHSzQxUVVYUll1cWhrWkg5WUFlYlNrOE9BZ1p1WlNLYnJjNVF0b3Zrbk02SUZpbw?oc=5",
+      "date": "Thu, 03 Dec 2026 11:58:00 GMT",
+      "formattedDate": "3.12.2026",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "ה-OECD מעלה את תחזית הצמיחה העולמית – ומזהיר מקריסת מניות ה-AI - כלכליסט",
+      "summary": "ה-OECD מעלה את תחזית הצמיחה העולמית – ומזהיר מקריסת מניות ה-AI כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80amlJRERsOUF5VjhEMENKSmdLNm50WDV2VVJ0dm9vZ0NHeDZYTzB0UkNWWTNrcEw3NDZWcEtZbzBFd0lRMjlBTnlOZlZ3bmkyMElSTlduM1NIWmJ4Y3ZHWW5pd1FVWVNoaXE4?oc=5",
+      "date": "Fri, 04 Dec 2026 11:16:00 GMT",
+      "formattedDate": "4.12.2026",
+      "category": "כלכליסט | מאקרו וריבית",
+      "categoryKey": "macro",
+      "badgeColor": "#b45309",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "עסקה שנייה תוך שבוע: מנור אוורגרין רוכשת 50% מהח��רה הביטחונית בי.אל ב-400 מיליון שקל - כלכליסט",
       "summary": "עסקה שנייה תוך שבוע: מנור אוורגרין רוכשת 50% מהחברה הביטחונית בי.אל ב-400 מיליון שקל כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04ZDR4NWZfOUxJSE1ENTFqX0x2Qk5aRm1vQ3FLUG4wYWlfSnZVSUZ2VVBoc3U2bUUyWS1sYnpaeWNCUW4xS1pPX0gtUnpFYTBUZ1dfN0tpbEtUcnluY3J5TkM0WQ?oc=5",
       "date": "Wed, 02 Dec 2026 19:23:00 GMT",
@@ -261,6 +250,28 @@
       "source": "כלכליסט"
     },
     {
+      "title": "דיסקונט יעמוד בדדליין? בנק ירושלים בוחן ��כישת מניות בכאל - כלכליסט",
+      "summary": "דיסקונט יעמוד בדדליין? בנק ירושלים בוחן רכישת מניות בכאל כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84Y3VmQ2FyQ21iNlFxVml0bmctbzRYS1JZR3lWQ0ZiNGpTaC1TUy1ORmc4Rmx4NkNFUUN4SGRkTkM0dk42dVdxeGVxRTA1MEZVNk9MVGsweGtUMEY2ekxFdWZvdw?oc=5",
+      "date": "Tue, 01 Dec 2026 20:30:00 GMT",
+      "formattedDate": "1.12.2026",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "חיסכון לטווח ארוך - איפה הרווח פטור ממס ומתי הכסף זמין - כלכליסט",
+      "summary": "חיסכון לטווח ארוך - איפה הרווח פטור ממס ומתי הכסף זמין כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleVlZYlZ2VFdOY3oxN2JvY1RrLVAwWk9nV2lBY3ZjNTZvcDNiV28tY0VyOVVtSmFHTHlmRGl3WkNYaDNpcVpEM05PZC1MZjl1bFZkV2lNTGFtZw?oc=5",
+      "date": "Mon, 07 Dec 2026 10:51:00 GMT",
+      "formattedDate": "לפני כ-18 שעות",
+      "category": "כלכליסט | פנסיה וחיסכון",
+      "categoryKey": "pension",
+      "badgeColor": "#059669",
+      "source": "כלכליסט"
+    },
+    {
       "title": "נדחו התביעות של משקיעי קרן אור נגד שלמה מעוז: \"לא היה שומר הסף של החברה\" - כלכליסט",
       "summary": "נדחו התביעות של משקיעי קרן אור נגד שלמה מעוז: \"לא היה שומר הסף של החברה\" כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTWTZVMEM4aGF4NEt1bW1PMWgyYndBY0JwQ1Jpc2VjUW5iRXhiS2gzU1ZwYkRzaHBhVy1CR3pkNFEwbGIyeGhzbUZJMjhzT2dMeVpkNkdMdHBJQjNINDJIS3E4bURSRVJB?oc=5",
@@ -272,22 +283,11 @@
       "source": "כלכליסט"
     },
     {
-      "title": "כלכליסט - חדשות הכלכלה, שוק ההון, הייטק ונדל\"ן בישראל | כלכליסט - כלכליסט",
-      "summary": "כלכליסט - חדשות הכלכלה, שוק ההון, הייטק ונדל\"ן בישראל | כלכליסט כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CVTM2QnpFUFBMSEZfdTJSbzdqVERDdUF2dlRDNXZwWkFkMFdaUm41UmNMdldtSE9lTnB4MmN1Y1c4LWF3WHQ0eGVrMTgwREwwV3lWZEtiTjJMU2IxOGxocw?oc=5",
-      "date": "Sat, 24 Dec 2016 01:22:04 GMT",
-      "formattedDate": "24.12.2016",
-      "category": "כלכליסט | נדל\"ן ומשכנתאות",
-      "categoryKey": "realestate",
-      "badgeColor": "#ea580c",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "הפסדים של עד מיליון שקל: רשות ני\"ע מזהירה מהונאות משקיעים בקבוצות ווטסאפ - כלכליסט",
-      "summary": "הפסדים של עד מיליון שקל: רשות ני\"ע מזהירה מהונאות משקיעים בקבוצות ווטסאפ כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QNEpHaGhuSG5PTjhkbVZGUndxU3dYT0I0Y25hUS1lQTJNQ1VIT0VQWm1PbjVKTkFfU25pMnZ0RUNvNlI1R0NYQkRrMmVGTnhzRDVMUVVkM0dYQ1VZbUhDMWFjaw?oc=5",
-      "date": "Tue, 01 Dec 2026 14:19:00 GMT",
-      "formattedDate": "1.12.2026",
+      "title": "״אין דבר כזה שנקרא זמן טוב לקנות״: מה באפט השאיר לנו - כלכליסט",
+      "summary": "״אין דבר כזה שנקרא זמן טוב לקנות״: מה באפט השאיר לנו כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DZ09BMkhGMXlUY1RkOWZXbkZvaHZWVEYyM3BKTlBEdGhSV1RZWFZsTHp0bGFVREItSGVlZF9Nd1k0T1J4dlhPMlB0YTBseWFSM1RuNmlfV3Y0WjI2bElycmln?oc=5",
+      "date": "Thu, 03 Dec 2026 13:08:00 GMT",
+      "formattedDate": "3.12.2026",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
