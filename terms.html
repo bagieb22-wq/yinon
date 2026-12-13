@@ -499,8 +499,38 @@
             .page-header h1 {
                 font-size: 1.8rem;
             }
+        }
+        /* Navigation: wrap to another row instead of running off the screen */
+        .brand-logo {
+            flex-shrink: 0;
+        }
+        .nav-container nav {
+            min-width: 0;
+        }
+        nav ul {
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 0.6rem 1rem;
+        }
+        nav a {
+            white-space: nowrap;
+            display: inline-block;
+        }
+        @media (max-width: 768px) {
+            header {
+                position: static;
+            }
+            .nav-container {
+                flex-direction: column;
+                gap: 10px;
+                padding: 1rem;
+            }
             nav ul {
-                display: none;
+                overflow-x: visible;
+                padding-bottom: 0;
+                gap: 10px;
+                font-size: 0.9rem;
             }
         }
     </style>
