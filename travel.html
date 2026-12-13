@@ -854,6 +854,28 @@
                 font-size: 0.9rem;
             }
         }
+        /* Desktop: keep the whole menu, including the contact button, on one row */
+        @media (min-width: 1200px) {
+            .nav-container {
+                max-width: 1400px;
+                padding: 0.8rem 1.5rem;
+                gap: 1rem;
+            }
+            nav ul {
+                gap: 0.6rem 0.9rem;
+            }
+            nav a {
+                font-size: 0.95rem;
+            }
+        }
+        @media (min-width: 1400px) {
+            nav ul {
+                gap: 0.6rem 1.2rem;
+            }
+            nav a {
+                font-size: 1rem;
+            }
+        }
     </style>
 
         </head>
