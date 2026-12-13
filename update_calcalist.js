@@ -48,17 +48,8 @@ function formatHebrewDate(pubDateStr) {
     try {
         const d = new Date(pubDateStr);
         if (isNaN(d.getTime())) return 'מהדורת שוק ההון';
-        const now = new Date();
-        const diffMs = now - d;
-        const diffHours = Math.floor(diffMs / (1000 * 60 * 60));
-        if (diffHours < 1) {
-            const diffMin = Math.max(1, Math.floor(diffMs / (1000 * 60)));
-            return `לפני ${diffMin} דקות`;
-        }
-        if (diffHours < 24) {
-            return `לפני כ-${diffHours} שעות`;
-        }
-        return d.toLocaleDateString('he-IL', { day: 'numeric', month: 'numeric', year: 'numeric' });
+        // Absolute date: a relative one ("3 hours ago") goes stale between updates
+        return d.toLocaleString('he-IL', { timeZone: 'Asia/Jerusalem', day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' });
     } catch (e) {
         return 'מהדורת שוק ההון';
     }
@@ -126,7 +117,7 @@ function fetchCalcalistNews() {
                 source: "כלכליסט - שוק ההון (Calcalist Market)",
                 source_url: "https://www.calcalist.co.il/market",
                 last_updated: new Date().toISOString(),
-                formatted_updated: new Date().toLocaleDateString('he-IL', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' }),
+                formatted_updated: new Date().toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem', weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' }),
                 breaking_news: parsed.slice(0, 10).map(a => a.title),
                 lead_story: parsed[0],
                 side_stories: parsed.slice(1, 3),

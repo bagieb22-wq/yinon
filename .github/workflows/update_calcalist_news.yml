@@ -2,8 +2,11 @@ name: Auto Update Calcalist Market News
 
 on:
   schedule:
-    # Runs at 04:00, 08:00, 12:00, 16:00 UTC (07:00, 11:00, 15:00, 19:00 Israel Time) Sunday-Friday
-    - cron: '0 4,8,12,16 * * 0-5'
+    # UTC times (Israel time: +2h in winter, +3h in summer). No runs on Friday afternoon/evening or Saturday.
+    # Sunday-Thursday: 04:00, 08:00, 12:00, 16:00 UTC
+    - cron: '0 4,8,12,16 * * 0-4'
+    # Friday: morning only, early enough that a delayed run still finishes before Shabbat
+    - cron: '0 4,8 * * 5'
   workflow_dispatch: # Allows manual trigger anytime from GitHub Actions tab
 
 permissions:
