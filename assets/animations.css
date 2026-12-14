@@ -1,0 +1,43 @@
+/* אנימציות האתר - IBS. נטען יחד עם animations.js.
+   הכול בתוך no-preference: מי שביקש במכשיר "הפחתת תנועה" רואה אתר סטטי. */
+@media (prefers-reduced-motion: no-preference) {
+    @keyframes ibsRise {
+        from { opacity: 0; transform: translateY(24px); }
+        to { opacity: 1; transform: none; }
+    }
+
+    @keyframes ibsHalo {
+        from { box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25), 0 0 0 0 rgba(37, 211, 102, 0.55); }
+        to { box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25), 0 0 0 20px rgba(37, 211, 102, 0); }
+    }
+
+    /* כניסת הכותרת הראשית בטעינת הדף */
+    #hero-track > .hero-slide:first-child .hero-content > *,
+    .hero > .hero-content > *,
+    .page-header > *,
+    .masthead-title {
+        animation: ibsRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+    .hero-content > :nth-child(2), .page-header > :nth-child(2) { animation-delay: 0.1s !important; }
+    .hero-content > :nth-child(3), .page-header > :nth-child(3) { animation-delay: 0.2s !important; }
+    .hero-content > :nth-child(4) { animation-delay: 0.3s !important; }
+
+    /* הילה קצרה סביב כפתור הוואטסאפ, שלוש פעמים ונעצרת */
+    .whatsapp-float { animation: ibsHalo 1.4s ease-out 2s 3; }
+
+    /* תגובה לריחוף עכבר */
+    .why-us-card, .value-item, .step-item { transition: transform 0.3s, box-shadow 0.3s; }
+    .why-us-card > i, .service-card > i, .value-item > i,
+    .fa-arrow-left { transition: transform 0.3s ease; }
+
+    @media (hover: hover) {
+        .why-us-card:hover, .value-item:hover, .step-item:hover { transform: translateY(-5px); }
+        .why-us-card:hover > i, .service-card:hover > i, .value-item:hover > i { transform: scale(1.15); }
+        a:hover > .fa-arrow-left, button:hover > .fa-arrow-left { transform: translateX(-5px); }
+    }
+}
+
+/* animations.js מוסיף את המחלקה רק לתוכן שעוד לא נראה על המסך */
+@media screen and (prefers-reduced-motion: no-preference) {
+    .ibs-wait { opacity: 0; }
+}
