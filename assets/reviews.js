@@ -7,6 +7,8 @@
     const PLACE_ID = 'ChIJ3yj0liZLHRURgHThdfmGMSY';
     const URL = 'https://service-reviews-ultimate.elfsight.com/data/sources?uris%5B%5D=' + PLACE_ID;
     const COUNTER_MS = 1300; // מעט יותר ממשך אנימציית הספירה בדף
+    // השירות דוחה לפעמים בקשות, ולכן מנסים שוב אחרי 3, 8 ו-20 שניות
+    const RETRY_MS = [3000, 8000, 20000];
 
     function setCounter(el, value) {
         if (el.getAttribute('data-target') === value) return;
@@ -26,11 +28,20 @@
         });
     }
 
-    fetch(URL)
-        .then(function (res) {
-            if (!res.ok) throw new Error('HTTP ' + res.status);
-            return res.json();
-        })
+    function load(attempt) {
+        return fetch(URL, { cache: 'no-store' })
+            .then(function (res) {
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                return res.json();
+            })
+            .catch(function (err) {
+                if (attempt >= RETRY_MS.length) throw err;
+                return new Promise(function (resolve) { setTimeout(resolve, RETRY_MS[attempt]); })
+                    .then(function () { return load(attempt + 1); });
+            });
+    }
+
+    load(0)
         .then(function (body) {
             const source = body.result.data.find(function (s) { return s.uri === PLACE_ID; });
             const rating = Number(source.rating);
