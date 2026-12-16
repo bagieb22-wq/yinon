@@ -1,19 +1,19 @@
 {
   "source": "כלכליסט - שוק ההון (Calcalist Market)",
   "source_url": "https://www.calcalist.co.il/market",
-  "last_updated": "2026-12-16T14:59:16.579Z",
-  "formatted_updated": "יום רביעי, 16 בדצמבר 2026 בשעה 16:59",
+  "last_updated": "2026-12-16T22:50:25.229Z",
+  "formatted_updated": "יום חמישי, 17 בדצמבר 2026 בשעה 00:50",
   "breaking_news": [
     "העולם וישראל מתחמשים בקצב שיא - אז למה המניות הביטחוניות דווקא יורדות? - כלכליסט",
     "הבנקים העלו את הריבית על הפיקדונות - איפה תקבלו את התשואה הגבוהה ביותר - כלכליסט",
     "מדד נובמבר ירד ב-0.2%, האינפלציה עלתה ל-1.4%; הדירות התייקרו - כלכליסט",
-    "ק��ן טרנר נכנסת למשרד התחבורה ועוקצת את רגב: \"אצלי הרמזורים יהיו רק בכבישים\" - כלכליסט",
     "\"קרן הון סיכון שלא תשתנה לא תשרוד\" - כלכליסט",
+    "קרן טרנר נכנסת למשרד התחבורה ועוקצת את רגב: \"אצלי הרמזורים יהיו רק בכבישים\" - כלכליסט",
+    "האישה הראשונה בתפקיד: קרן לוי תמונה למנכ\"לית משרד הכלכלה - כלכליסט",
     "מניות הבנייה מזנקות בבורסה בת\"א על רקע ההערכות שמס הרכישה למשקיעים יירד - כלכליסט",
-    "האישה הראשונה בתפקיד: קרן לוי תמונה ��מנכ\"לית משרד הכלכלה - כלכליסט",
     "\"קרן הון סיכון שלא תשתנה לא תשרוד\": יו\"ר קבוצת פוקס ברכבת ההשקעות - כלכליסט",
-    "לקראת שנה של עליות ריבית בארה\"ב: האם עדיף להיצמד למדד או לסמוך על מנהלי ההשקעות - כלכליסט",
-    "קוואמקור הי��ראלית גייסה 34 מיליון דולר: תתחרה ב-IBM וגוגל - כלכליסט"
+    "קוואמקור הישראלית גייסה 34 מיליון דולר: תתחרה ב-IBM וגוגל - כלכליסט",
+    "לקראת שנה של עליות ריבית בארה\"ב: האם עדיף להיצמד למדד או לסמוך על מנהלי ההשקעות - כלכליסט"
   ],
   "lead_story": {
     "title": "העולם וישראל מתחמשים בקצב שיא - אז למה המניות הביטחוניות דווקא יורדות? - כלכליסט",
@@ -52,7 +52,18 @@
   ],
   "articles": [
     {
-      "title": "ק��ן טרנר נכנסת למשרד התחבורה ועוקצת את רגב: \"אצלי הרמזורים יהיו רק בכבישים\" - כלכליסט",
+      "title": "\"קרן הון סיכון שלא תשתנה לא תשרוד\" - כלכליסט",
+      "summary": "\"קרן הון סיכון שלא תשתנה לא תשרוד\" כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56VzNZNU1Kaldka0VWZVUtVU5VbkQxQjl2REJRMHljYUEzVXdpMGRwNV83RXRfQ1FMYXpMUE1FWkFScGlEbWlycmFSYmRBektGVEh0UG92c2llUQ?oc=5",
+      "date": "Wed, 16 Dec 2026 07:50:00 GMT",
+      "formattedDate": "16.12.2026, 09:50",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "קרן טרנר נכנסת למשרד התחבורה ועוקצת את רגב: \"אצלי הרמזורים יהיו רק בכבישים\" - כלכליסט",
       "summary": "קרן טרנר נכנסת למשרד התחבורה ועוקצת את רגב: \"אצלי הרמזורים יהיו רק בכבישים\" כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OdTBoYkZKSXQ4VElGUUc0V2RGZTJtR3VybXJmRVdlb2pfNGU3Y0pJbmRJV2VuQ01EMWZaaW52Rm1uaGRKZFhwYTdSb25UemJnUVRhSlplUThudF94MTRSVjN6Zmxua2o2?oc=5",
       "date": "Tue, 15 Dec 2026 10:01:00 GMT",
@@ -63,11 +74,11 @@
       "source": "כלכליסט"
     },
     {
-      "title": "\"קרן הון סיכון שלא תשתנה לא תשרוד\" - כלכליסט",
-      "summary": "\"קרן הון סיכון שלא תשתנה לא תשרוד\" כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56VzNZNU1Kaldka0VWZVUtVU5VbkQxQjl2REJRMHljYUEzVXdpMGRwNV83RXRfQ1FMYXpMUE1FWkFScGlEbWlycmFSYmRBektGVEh0UG92c2llUQ?oc=5",
-      "date": "Wed, 16 Dec 2026 07:50:00 GMT",
-      "formattedDate": "16.12.2026, 09:50",
+      "title": "האישה הראשונה בתפקיד: קרן לוי תמונה למנכ\"לית משרד הכלכלה - כלכליסט",
+      "summary": "האישה הראשונה בתפקיד: קרן לוי תמונה למנכ\"לית משרד הכלכלה כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfRF9ROFNXQnZFbnJHNjNOR0RaeXMwZE5Ua2RVb1U0LWQ5YmNGV0kzWWc3LWFGd1VaVWljQ3ZnR2VOeTVCSmhWajZ4UnNESWR0UHd0S2pTSWRkMkFKcHlGZWlZd0NkczJw?oc=5",
+      "date": "Sun, 13 Dec 2026 09:31:00 GMT",
+      "formattedDate": "13.12.2026, 11:31",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -85,22 +96,22 @@
       "source": "כלכליסט"
     },
     {
-      "title": "האישה הראשונה בתפקיד: קרן לוי תמונה ��מנכ\"לית משרד הכלכלה - כלכליסט",
-      "summary": "האישה הראשונה בתפקיד: קרן לוי תמונה למנכ\"לית משרד הכלכלה כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfRF9ROFNXQnZFbnJHNjNOR0RaeXMwZE5Ua2RVb1U0LWQ5YmNGV0kzWWc3LWFGd1VaVWljQ3ZnR2VOeTVCSmhWajZ4UnNESWR0UHd0S2pTSWRkMkFKcHlGZWlZd0NkczJw?oc=5",
-      "date": "Sun, 13 Dec 2026 09:31:00 GMT",
-      "formattedDate": "13.12.2026, 11:31",
+      "title": "\"קרן הון סיכון שלא תשתנה לא תשרוד\": יו\"ר קבוצת פוקס ברכבת ההשקעות - כלכליסט",
+      "summary": "\"קרן הון סיכון שלא תשתנה לא תשרוד\": יו\"ר קבוצת פוקס ברכבת ההשקעות כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WSDlKR3J6RUpud2FhSDlnMmI2dnkya0RvOE9oSHd2V0VKSWdBY2tfaDRNdFk5My11aS1RdEV6Yk9jN1R6dTEzYWUyelVheVN5bllnVERhS1ZXTWNhS3I5ZWxab1Q?oc=5",
+      "date": "Wed, 16 Dec 2026 08:33:00 GMT",
+      "formattedDate": "16.12.2026, 10:33",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
       "source": "כלכליסט"
     },
     {
-      "title": "\"קרן הון סיכון שלא תשתנה לא תשרוד\": יו\"ר קבוצת פוקס ברכבת ההשקעות - כלכליסט",
-      "summary": "\"קרן הון סיכון שלא תשתנה לא תשרוד\": יו\"ר קבוצת פוקס ברכבת ההשקעות כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WSDlKR3J6RUpud2FhSDlnMmI2dnkya0RvOE9oSHd2V0VKSWdBY2tfaDRNdFk5My11aS1RdEV6Yk9jN1R6dTEzYWUyelVheVN5bllnVERhS1ZXTWNhS3I5ZWxab1Q?oc=5",
-      "date": "Wed, 16 Dec 2026 08:33:00 GMT",
-      "formattedDate": "16.12.2026, 10:33",
+      "title": "קוואמקור הישראלית גייסה 34 מיליון דולר: תתחרה ב-IBM וגוגל - כלכליסט",
+      "summary": "קוואמקור הישראלית גייסה 34 מיליון דולר: תתחרה ב-IBM וגוגל כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HdFIxQ0NLWnhWS3hIczl6SDMzWTNWZVF3dURIc29KeDNMZGdPaXNUX1F2ZGFtSC1RRlFPRzg3ME9XbFZuSk1ISUJWcW13SF9hRkpmRmZ5eHZuSG5pYUd1YUl3VU9GYXdkeF9N?oc=5",
+      "date": "Mon, 14 Dec 2026 12:00:00 GMT",
+      "formattedDate": "14.12.2026, 14:00",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -118,19 +129,8 @@
       "source": "כלכליסט"
     },
     {
-      "title": "קוואמקור הי��ראלית גייסה 34 מיליון דולר: תתחרה ב-IBM וגוגל - כלכליסט",
-      "summary": "קוואמקור הישראלית גייסה 34 מיליון דולר: תתחרה ב-IBM וגוגל כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HdFIxQ0NLWnhWS3hIczl6SDMzWTNWZVF3dURIc29KeDNMZGdPaXNUX1F2ZGFtSC1RRlFPRzg3ME9XbFZuSk1ISUJWcW13SF9hRkpmRmZ5eHZuSG5pYUd1YUl3VU9GYXdkeF9N?oc=5",
-      "date": "Mon, 14 Dec 2026 12:00:00 GMT",
-      "formattedDate": "14.12.2026, 14:00",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "קרן ספרה מציגה תשואה של 635% ב-15 שנה ומסמנת את המניה הבאה בבורסה - כלכליסט",
-      "summary": "קרן ספרה מציגה תשואה של 635% ב-15 שנה ומסמנת את המניה הבאה בבורסה כלכליסט",
+      "title": "קרן ספרה מציגה תשואה של 653% ב-15 שנה ומסמנת את המניה הבאה בבורסה - כלכליסט",
+      "summary": "קרן ספרה מציגה תשואה של 653% ב-15 שנה ומסמנת את המניה הבאה בבורסה כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xNWJPcHZjQ3hkS2ZoSmxIQXlBNVFvSDJNV21PdF8zWU1QQXdILVVqT2pDRDlCQUpKWHVBNm8xZGs5bTdMYVdXeS16NjY1TndQNDJQRjlxV2k0U0hERUdUdWVQcw?oc=5",
       "date": "Sun, 13 Dec 2026 15:37:00 GMT",
       "formattedDate": "13.12.2026, 17:37",
@@ -151,17 +151,6 @@
       "source": "כלכליסט"
     },
     {
-      "title": "נובמבר אדום בקרנות ההשתלמות: מי הקרן שחמקה מהירידות? - כלכליסט",
-      "summary": "נובמבר אדום בקרנות ההשתלמות: מי הקרן שחמקה מהירידות? כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aSmNvNGc0ZEx5SG5DX2dCZnk2VWx3Z2s4VmhQVmwtTHhZRGV1ZlFEZTdPUzNra2hpakFYc2xtQmp2MGxVQzc0ZXpiVktOdS1FVzNZcXFMZFlaaThnYWxEam9R?oc=5",
-      "date": "Wed, 16 Dec 2026 12:02:00 GMT",
-      "formattedDate": "16.12.2026, 14:02",
-      "category": "כלכליסט | פנסיה וחיסכון",
-      "categoryKey": "pension",
-      "badgeColor": "#059669",
-      "source": "כלכליסט"
-    },
-    {
       "title": "הוועדה החדשה בכנסת שתעמוד במוקד המאבק על כספי החוסכים בישראל - כלכליסט",
       "summary": "הוועדה החדשה בכנסת שתעמוד במוקד המאבק על כספי החוסכים בישראל כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02dlNqSDVtUG42YWFKWmttZWNjeVVZeHJIR0lYelh1WWRhVDk2UmNSOHR4QU84UUZsZW1meXhjRUdKR0ozSG81ZHJiZXNZa2lhczZFbTVKejVXeGpVTmJkRUZ6TQ?oc=5",
@@ -173,7 +162,29 @@
       "source": "כלכליסט"
     },
     {
-      "title": "הבורסה רוכשת את השליטה בחברת הסליקה מס\"ב ב-146 מיליון שקל - כלכליסט",
+      "title": "נובמבר אדום בקרנות ההשתלמות: מי הקרן שחמקה מהירידות? - כלכליסט",
+      "summary": "נובמבר אדום בקרנות ההשתלמות: מי הקרן שחמקה מהירידות? כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aSmNvNGc0ZEx5SG5DX2dCZnk2VWx3Z2s4VmhQVmwtTHhZRGV1ZlFEZTdPUzNra2hpakFYc2xtQmp2MGxVQzc0ZXpiVktOdS1FVzNZcXFMZFlaaThnYWxEam9R?oc=5",
+      "date": "Wed, 16 Dec 2026 12:02:00 GMT",
+      "formattedDate": "16.12.2026, 14:02",
+      "category": "כלכליסט | פנסיה וחיסכון",
+      "categoryKey": "pension",
+      "badgeColor": "#059669",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "\"אין מודל אמיתי לעולם הבינה המלאכותית, שנמצא בסיכון גבוה. אנחנו רואים אותו קורס\" - כלכליסט",
+      "summary": "\"אין מודל אמיתי לעולם הבינה המלאכותית, שנמצא בסיכון גבוה. אנחנו רואים אותו קורס\" כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05YmFfa1gyRXFwZHlVWWR2Q2FtMy1ya2c2SG1nUnlDZVJodmxlbGlXZWN4SS1xV3pWQS04ZzlqOV81d19zWWtuaWZwTTQ4R1h0RnQ3MTFLTGNXM1pTbkdGY3BNYw?oc=5",
+      "date": "Mon, 14 Dec 2026 08:39:00 GMT",
+      "formattedDate": "14.12.2026, 10:39",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "הבורסה ��וכשת את השליטה בחברת הסליקה מס\"ב ב-146 מיליון שקל - כלכליסט",
       "summary": "הבורסה רוכשת את השליטה בחברת הסליקה מס\"ב ב-146 מיליון שקל כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xR0NDQVdBT2FWNlA3cXRSN2lUakpYUEdETFRJRktrODBtVDF5RFRaQnAtODcyVDVCeHM2MWxJc2puVU1EZi1rX3dhakpLNktvcjVCcnc5UlVkWlVwWEhrUTBTOA?oc=5",
       "date": "Tue, 15 Dec 2026 17:27:00 GMT",
@@ -184,11 +195,11 @@
       "source": "כלכליסט"
     },
     {
-      "title": "\"אין מודל אמיתי לעולם הבינה המלאכותית, שנמצא בסיכון גבוה. אנחנו רואי�� אותו קורס\" - כלכליסט",
-      "summary": "\"אין מודל אמיתי לעולם הבינה המלאכותית, שנמצא בסיכון גבוה. אנחנו רואים אותו קורס\" כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05YmFfa1gyRXFwZHlVWWR2Q2FtMy1ya2c2SG1nUnlDZVJodmxlbGlXZWN4SS1xV3pWQS04ZzlqOV81d19zWWtuaWZwTTQ4R1h0RnQ3MTFLTGNXM1pTbkdGY3BNYw?oc=5",
-      "date": "Mon, 14 Dec 2026 08:39:00 GMT",
-      "formattedDate": "14.12.2026, 10:39",
+      "title": "\"המערב מפגר אחרי סין\": מייסד NSO גייס 100 מיליון דולר לקרן השקעות בסייבר התקפי - כלכליסט",
+      "summary": "\"המערב מפגר אחרי סין\": מייסד NSO גייס 100 מיליון דולר לקרן השקעות בסייבר התקפי כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MaVpoV1kwd0ZtUnBaVzRJQ1JmV3E5a1k1clQ3Q3JPNUhfU29pV3RhNG15TjFGY1pOMEZjM3A4Y005SC1XM1pyS0t3YTZFalFHdEJsdG9MSlJlY0NHejRPaGk4Mkp3RTZNS0pJ?oc=5",
+      "date": "Thu, 10 Dec 2026 04:00:00 GMT",
+      "formattedDate": "10.12.2026, 06:00",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -200,6 +211,28 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lUGt1c0Z4aDFFQV9pNTdWQ0F0MTJrVzlFR1NYeDY3RllvRmxCeWpGbERDWWxrdlFKa2FVNkZheERJLUJkekhJcHRLS2JIaHVfUnRwaWlpOUV5Wk5pOVB0ZUJn?oc=5",
       "date": "Wed, 16 Dec 2026 14:03:00 GMT",
       "formattedDate": "16.12.2026, 16:03",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "יותר קווי שיט וערבות של ממשלת גרמניה: נחשפת ההצעה החדשה של פימי והאפאג-לויד לרכישת צים - כלכליסט",
+      "summary": "יותר קווי שיט וערבות של ממשלת גרמניה: נחשפת ההצעה החדשה של פימי והאפאג-לויד לרכישת צים כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OVDBySmxIMFhzY2Z5ZlE5b25nMU1HYnFrbGR4MG5TV19jUjBhZk15b1BFY1dOZE5sVXF5X1A2cjgyalVvclNvNi1md2dJM19vang3OWJxMzE1OWJhb3QxRFZB?oc=5",
+      "date": "Mon, 14 Dec 2026 11:46:00 GMT",
+      "formattedDate": "14.12.2026, 13:46",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "בעקבות מחדל פליי דובאי: אבטחת הטיסות הזרות תועבר לרשות התעופה - כלכליסט",
+      "summary": "בעקבות מחדל פליי דובאי: אבטחת הטיסות הזרות תועבר לרשות התעופה כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zcm1aT2F5WV8wcXp3eEJhRWU0SVFXY3M2dVVza2pPQW9JRFBtY25QTnV2cjZ5V3d1VGZ3TDV4YjN5Sm1mMzV1bGZhQTd3eU5qZm4tYnpoaFBlbWIzMGI0QzdXcFVVZGNQelE?oc=5",
+      "date": "Wed, 16 Dec 2026 15:25:00 GMT",
+      "formattedDate": "16.12.2026, 17:25",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -228,22 +261,22 @@
       "source": "כלכליסט"
     },
     {
-      "title": "השב\"כ סלל את הדרך לבעלי השליטה בפרטנר למכור מניות ב-430 מיליון שקל - כלכליסט",
-      "summary": "השב\"כ סלל את הדרך לבעלי השליטה בפרטנר למכור מניות ב-430 מיליון שקל כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OWlpPcTRuS0V3RFhTZElvaWNLNkN2MEZKaS1GalpMVDdkXzZESkpWb2lubExQajczdFFfM3FDYi1NcVBYd3U4RUNTeDREaElVN2ZJbVlVUzlvSjI4ekQ0M1lR?oc=5",
-      "date": "Fri, 11 Dec 2026 07:36:00 GMT",
-      "formattedDate": "11.12.2026, 09:36",
+      "title": "טרנר פיטרה את משה בן זקן ומינתה מנכ\"ל חדש למשרד התחבורה - כלכליסט",
+      "summary": "טרנר פיטרה את משה בן זקן ומינתה מנכ\"ל חדש למשרד התחבורה כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLemcwQVBFZTMwRzVxSFpsNnhFVWlGUjFlNWs2ejEyYkZZc3ZuSHZlRVVkZWxYZk96bXBBaGtmeDQ4eEQ3TWhjRG5ZTVhHZWpaNFlwMkdPVEMzTDYwMTZwOExyVXBBeUY3?oc=5",
+      "date": "Mon, 14 Dec 2026 07:54:00 GMT",
+      "formattedDate": "14.12.2026, 09:54",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
       "source": "כלכליסט"
     },
     {
-      "title": "טרנר פיטרה את משה בן זקן ומינתה מנכ\"ל חדש למשרד התחבורה - כלכליסט",
-      "summary": "טרנר פיטרה את משה בן זקן ומינתה מנכ\"ל חדש למשרד התחבורה כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLemcwQVBFZTMwRzVxSFpsNnhFVWlGUjFlNWs2ejEyYkZZc3ZuSHZlRVVkZWxYZk96bXBBaGtmeDQ4eEQ3TWhjRG5ZTVhHZWpaNFlwMkdPVEMzTDYwMTZwOExyVXBBeUY3?oc=5",
-      "date": "Mon, 14 Dec 2026 07:54:00 GMT",
-      "formattedDate": "14.12.2026, 09:54",
+      "title": "השב\"כ סלל את הדרך לבעלי השליטה בפרטנר למכור מניות ב-430 מיליון שקל - כלכליסט",
+      "summary": "השב\"כ סלל את הדרך לבעלי השליטה בפרטנר למכור מניות ב-430 מיליון שקל כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OWlpPcTRuS0V3RFhTZElvaWNLNkN2MEZKaS1GalpMVDdkXzZESkpWb2lubExQajczdFFfM3FDYi1NcVBYd3U4RUNTeDREaElVN2ZJbVlVUzlvSjI4ekQ0M1lR?oc=5",
+      "date": "Fri, 11 Dec 2026 07:36:00 GMT",
+      "formattedDate": "11.12.2026, 09:36",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -258,39 +291,6 @@
       "category": "כלכליסט | נדל\"ן ומשכנתאות",
       "categoryKey": "realestate",
       "badgeColor": "#ea580c",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "מיזוג דוניץ עם דן נדל\"ן מתנדנד? חברים בדן מתנגדים למהלך - כלכליסט",
-      "summary": "מיזוג דוניץ עם דן נדל\"ן מתנדנד? חברים בדן מתנגדים למהלך כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDNTVPanZzQTQ5WnNLSVhqNndNRjdUNEJHbno3ZllET0EzbDloaGR0YXlYalItVkh4TFVFSFJUd2dMdzRUVEI0RUhoenl4Q1NGOXlFOXhOcDBwR0ZVT0tDdVZR?oc=5",
-      "date": "Thu, 10 Dec 2026 04:00:00 GMT",
-      "formattedDate": "10.12.2026, 06:00",
-      "category": "כלכליסט | נדל\"ן ומשכנתאות",
-      "categoryKey": "realestate",
-      "badgeColor": "#ea580c",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "בצל חקירת רשות ני\"ע: סימני שאלה סביב הנפקת מניות ברק בית השקעות לפני שנתיים - כלכליסט",
-      "summary": "בצל חקירת רשות ני\"ע: סימני שאלה סביב הנפקת מניות ברק בית השקעות לפני שנתיים כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRc0xrSWQ0VUYwaU5YaHVEZllEOWI3cG9mcWx2cEdPUjZhYkRHWkZ6QVF5Q0NfcXZWVWFuT0dFSkpXMS1kT2dsNEQ0U0tpR0dxbnZkR2V0eTRfWmo0SERGOTNXZw?oc=5",
-      "date": "Wed, 09 Dec 2026 17:45:00 GMT",
-      "formattedDate": "9.12.2026, 19:45",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "לאחר המעבר למסחר 23/5: אלו חמש המניות שכיכבו בוול סטריט בלילה - כלכליסט",
-      "summary": "לאחר המעבר למסחר 23/5: אלו חמש המניות שכיכבו בוול סטריט בלילה כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGYnl3MzhqdklETXUxOHJKbTc3TG03dzhTNVFJQktpSlBsS0VJM3FXRHFpMzF4WWNHUDlmaUtpT000QnRFaWowV3pRWnZfV1Bmc0lUbW9MTzNnUEpDMmp5OGFCbw?oc=5",
-      "date": "Sat, 12 Dec 2026 09:01:00 GMT",
-      "formattedDate": "12.12.2026, 11:01",
-      "category": "כלכליסט | וול סטריט ומדדים",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#0284c7",
       "source": "כלכליסט"
     }
   ]
