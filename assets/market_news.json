@@ -1,19 +1,19 @@
 {
   "source": "כלכליסט - שוק ההון (Calcalist Market)",
   "source_url": "https://www.calcalist.co.il/market",
-  "last_updated": "2026-12-23T11:05:11.499Z",
-  "formatted_updated": "יום רביעי, 23 בדצמבר 2026 בשעה 13:05",
+  "last_updated": "2026-12-23T18:28:53.782Z",
+  "formatted_updated": "יום רביעי, 23 בדצמבר 2026 בשעה 20:28",
   "breaking_news": [
     "סקנדרי ענק בראפיד: טרגט גלובל במגעים למכירת אחזקותיה ב-500-400 מיליון דולר - כלכליסט",
     "לא מחכים לאקזיט: עובדי איילנד ימכרו מניות ב-100 מיליון דולר - כלכליסט",
     "מתקרב לנמרודי: מוריס וילנר רכש מניות הכשרת הישוב ב-110 מיליון שקל והגיע להחזקה של 22% - כלכליסט",
+    "אינפלציית הליבה בארה\"ב בשיא של שלוש שנים: הלחץ על הפד להעלות ריבית גובר - כלכליסט",
     "אחת התרומות הגדולות בהיסטוריה: מאסק ו-SpaceX החלו בהעברת מניות לחשבונות טראמפ - כלכליסט",
     "פקקים בים: האתגרים שמחכים לטרנר בנמלים - כלכליסט",
     "השבבים הישראליים בין בום ה-AI לחשש מהתפוצצות הבועה - כלכליסט",
-    "מנכ\"לית ג'י סיט��: \"איבדנו את אמון השוק. אצטרך לעבוד קשה כדי להחזיר אותו\" - כלכליסט",
+    "מנכ\"לית ג'י סיטי: \"איבדנו את אמון השוק. אצטרך לעבוד קשה כדי להחזיר אותו\" - כלכליסט",
     "טרנר מבקשת לבטל את החיוב לפי דקות בחניונים – אך לא מובטחת הוזלה לצרכנים - כלכליסט",
-    "משק אנרגיה תמכור חשמל ב־1.1 מיליארד שקל ל־10 שנים לאלומנרג'י של קרן אלומה - כלכליסט",
-    "אחרי שאיבדה 98% משווייה: פימי רוכשת את השליטה במיטרוניקס ב־200 מיליון שקל - כלכליסט"
+    "מאחורי השם הכללי הסתתרו שבבים, ומסלולי גמל במיטב ואיילון ירדו בחדות - כלכליסט"
   ],
   "lead_story": {
     "title": "סקנדרי ענק בראפיד: טרגט גלובל במגעים למכירת אחזקותיה ב-500-400 מיליון דולר - כלכליסט",
@@ -52,6 +52,17 @@
   ],
   "articles": [
     {
+      "title": "אינפלציית הליבה בארה\"ב בשיא של שלוש שנים: הלחץ על הפד להעלות ריבית גובר - כלכליסט",
+      "summary": "אינפלציית הליבה בארה\"ב בשיא של שלוש שנים: הלחץ על הפד להעלות ריבית גובר כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EdnlSRVpnN3J4cHE1UHJoLWhuVF9KV0tuOFRfOEtOOUtkaHItVHBhT2NCWE9rTk5zNGVXM04wMVdqbWF1Sk1OQTZTcXg4dUhJMjRPVlI5ekd5ZnhxUVVJdFFmMA?oc=5",
+      "date": "Wed, 23 Dec 2026 14:30:00 GMT",
+      "formattedDate": "23.12.2026, 16:30",
+      "category": "כלכליסט | וול סטריט ומדדים",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#0284c7",
+      "source": "כלכליסט"
+    },
+    {
       "title": "אחת התרומות הגדולות בהיסטוריה: מאסק ו-SpaceX החלו בהעברת מניות לחשבונות טראמפ - כלכליסט",
       "summary": "אחת התרומות הגדולות בהיסטוריה: מאסק ו-SpaceX החלו בהעברת מניות לחשבונות טראמפ כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QVDhCbkZEdlM1QU90VEJTWmhaSmR4a0p2cy1ZTWpOZi1ZT0VLWTJMTFB2ODJNNEJBVXJfNUhMZmNTVVVrZlR5VWpFaFhPcjRkbWtXenR6V2dBb0dFVGQ1RDIxNVFKaEtf?oc=5",
@@ -85,7 +96,7 @@
       "source": "כלכליסט"
     },
     {
-      "title": "מנכ\"לית ג'י סיט��: \"איבדנו את אמון השוק. אצטרך לעבוד קשה כדי להחזיר אותו\" - כלכליסט",
+      "title": "מנכ\"לית ג'י סיטי: \"איבדנו את אמון השוק. אצטרך לעבוד קשה כדי להחזיר אותו\" - כלכליסט",
       "summary": "מנכ\"לית ג'י סיטי: \"איבדנו את אמון השוק. אצטרך לעבוד קשה כדי להחזיר אותו\" כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlOHZ4cE42UGN1cDN2UmVaTEo1TUYyYTBjbXUyN1AwMUZoOVhfQVIwT1QxREpvclE5c20zQTNudTYtdmhULVBqYjFKbmFyLVYtUHRGbzJoZWhGNVVwTVdGcHNpNA?oc=5",
       "date": "Mon, 21 Dec 2026 11:08:00 GMT",
@@ -104,6 +115,17 @@
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "מאחורי השם הכללי הסתתרו שבבים, ומסלולי גמל במיטב ואיילון ירדו בחדות - כלכליסט",
+      "summary": "מאחורי השם הכללי הסתתרו שבבים, ומסלולי גמל במיטב ואיילון ירדו בחדות כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03cFlJaGJLQXJrSzF6eDZFcklHeHBubVV5R05lazRqYXBWRWY3cmgtTWVtaDFrZkcxb1FzcnBaWUNUNF9TY3FZc0xsNEN4RHNmaEdZTFRiUDg5TUtCMGlaZkhMYw?oc=5",
+      "date": "Mon, 21 Dec 2026 16:35:00 GMT",
+      "formattedDate": "21.12.2026, 18:35",
+      "category": "כלכליסט | פנסיה וחיסכון",
+      "categoryKey": "pension",
+      "badgeColor": "#059669",
       "source": "כלכליסט"
     },
     {
@@ -151,22 +173,11 @@
       "source": "כלכליסט"
     },
     {
-      "title": "פגיעה בנזילו��, במניות וביציבות: המוסדיים גדלים מהר מדי לבורסה המקומית - כלכליסט",
+      "title": "פגיעה בנזילות, במניות וביציבות: המוסדיים גדלים מהר מדי לבורסה המקומית - כלכליסט",
       "summary": "פגיעה בנזילות, במניות וביציבות: המוסדיים גדלים מהר מדי לבורסה המקומית כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00OXVFUWFObFpIVkRodGxHQ2dubk1Md2lVX1NTNG5NZHYxRWdZSUJrdUFkdnFGUHUzMmpVd0N0OWs2bUJiYTlNcm01TXR0MG1oZVVzRi1kRzhFXzhHUUJ4VnBMVQ?oc=5",
       "date": "Sun, 20 Dec 2026 08:09:00 GMT",
       "formattedDate": "20.12.2026, 10:09",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "קבוצת קיסו: המשקיעים הפרטיים ירכשו 9% נוספים לפי שווי של 300 מיליון שקל - כלכליסט",
-      "summary": "קבוצת קיסו: המשקיעים הפרטיים ירכשו 9% נוספים לפי שווי של 300 מיליון שקל כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYTDRrZ2pkTy1jZmxWc2pUZmk0aGtmV1Y4MlB0LURxaDdUa0FidDlsS2YwdmJEQmZNR3Fad21pLW9HbkZBWG1fazJuVnV6bFVSa28tWEk0c3NET0l0LXZEcHUtbw?oc=5",
-      "date": "Mon, 21 Dec 2026 13:07:00 GMT",
-      "formattedDate": "21.12.2026, 15:07",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -184,6 +195,17 @@
       "source": "כלכליסט"
     },
     {
+      "title": "קבוצת קיסו: המשקיעים הפרטיים ירכשו 9% נוספים לפי שווי של 300 מיליון שקל - כלכליסט",
+      "summary": "קבוצת קיסו: המשקיעים הפרטיים ירכשו 9% נוספים לפי שווי של 300 מיליון שקל כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYTDRrZ2pkTy1jZmxWc2pUZmk0aGtmV1Y4MlB0LURxaDdUa0FidDlsS2YwdmJEQmZNR3Fad21pLW9HbkZBWG1fazJuVnV6bFVSa28tWEk0c3NET0l0LXZEcHUtbw?oc=5",
+      "date": "Mon, 21 Dec 2026 13:07:00 GMT",
+      "formattedDate": "21.12.2026, 15:07",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
       "title": "\"אם נמשיך לתכנן קניונים כמו מחסנים, אנשים ילכו לאונליין\" - כלכליסט",
       "summary": "\"אם נמשיך לתכנן קניונים כמו מחסנים, אנשים ילכו לאונליין\" כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pekVUd2RHTXNJMmxTcGppSFJIMHppSnpmOFdBbXl1OUJNeDFGSWtRXzktajBjVkVSaUU3QWxKenIwdXZ0OGZMQ1dJTGxWa19xUVhwaVVqdFpacUpSOHdhUkNjb2twb3NtUnc?oc=5",
@@ -195,14 +217,14 @@
       "source": "כלכליסט"
     },
     {
-      "title": "העסקה נחתמה: האחים ספיר רוכשים 9% ממניות קרפור ב-75 מיליון שקל - כלכליסט",
-      "summary": "העסקה נחתמה: האחים ספיר רוכשים 9% ממניות קרפור ב-75 מיליון שקל כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIZzhZQnQ5QV9Jb0ltaHNRa2NfeGd6R0JkYlI4RURvR2NEd1lNOEVFNDN3QmRwZHNPa3BjN0RCdGNjNU5TaXdndnhFeHViWGdGVURHZWI5b0d5ZDdXclB0STVR?oc=5",
-      "date": "Tue, 22 Dec 2026 17:00:00 GMT",
-      "formattedDate": "22.12.2026, 19:00",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
+      "title": "ג'י סיטי מוכרת חמישה נכסים לארי נדל\"ן של צחי אבו בעד 810 מיליון שקל - כלכליסט",
+      "summary": "ג'י סיטי מוכרת חמישה נכסים לארי נדל\"ן של צחי אבו בעד 810 מיליון שקל כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RbXZSa2R0SEVvLURKZnExUVdOaWhfaFZFYzZqUWkzbTRfYTRJcHdjYWRHU1F6UGo0MnRRZmdjOWtwSVB3Mk5Ka1kzRGh3YnFNVWh1VHdJbElxUjNMdFlDNTNNWQ?oc=5",
+      "date": "Mon, 21 Dec 2026 08:24:00 GMT",
+      "formattedDate": "21.12.2026, 10:24",
+      "category": "כלכליסט | נדל\"ן ומשכנתאות",
+      "categoryKey": "realestate",
+      "badgeColor": "#ea580c",
       "source": "כלכליסט"
     },
     {
@@ -217,11 +239,22 @@
       "source": "כלכליסט"
     },
     {
-      "title": "חבל הצלה בתנאים נוחים: רפי גמיש ויריב לרנר בד��ך להשתלט על מידאס - כלכליסט",
+      "title": "חבל הצלה בתנאים נוחים: רפי גמיש ויריב לרנר בדרך להשתלט על מידאס - כלכליסט",
       "summary": "חבל הצלה בתנאים נוחים: רפי גמיש ויריב לרנר בדרך להשתלט על מידאס כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80MUd1QUJhSDcwbnhQWVVWVGtjYng3RkhMQTdtZnB3Y3ktLVJaUHpkMXVKQ0g2Yi1qT2x6RTFTX0NvQ2lTc2MyRDZINm40bE4zbHMxS3JBQlZFSmE1bDFFRF9IOA?oc=5",
       "date": "Sun, 20 Dec 2026 13:22:00 GMT",
       "formattedDate": "20.12.2026, 15:22",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "העסקה נחתמה: האחים ספיר רוכשים 9% ממניות קרפור ב-75 מיליון שקל - כלכליסט",
+      "summary": "העסקה נחתמה: האחים ספיר רוכשים 9% ממניות קרפור ב-75 מיליון שקל כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIZzhZQnQ5QV9Jb0ltaHNRa2NfeGd6R0JkYlI4RURvR2NEd1lNOEVFNDN3QmRwZHNPa3BjN0RCdGNjNU5TaXdndnhFeHViWGdGVURHZWI5b0d5ZDdXclB0STVR?oc=5",
+      "date": "Tue, 22 Dec 2026 17:00:00 GMT",
+      "formattedDate": "22.12.2026, 19:00",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -255,39 +288,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KM3A3Xy1lN0h4V3ZNWDRseGJSOHJzdlNXeFpoZzJJSFE1NlM2b1NyUDU5cHA4emt5SlN4YmtFRkdoODVOUTMzM1RNRjBFNW1rMzdKUkpaTjB3dWs2RVNOZTJib2lsRkVINjh3Qg?oc=5",
       "date": "Thu, 17 Dec 2026 04:00:00 GMT",
       "formattedDate": "17.12.2026, 06:00",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "תעתוע של סיפור: כשהמשקיעים והדירקטורים מתאהבים בנרטיב של החברה - כלכליסט",
-      "summary": "תעתוע של סיפור: כשהמשקיעים והדירקטורים מתאהבים בנרטיב של החברה כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80YkE0T1pjSDdXMTNYSmxCbW9LRTJha2dOSGhBLVNneWMxTkFEU2VjZXJscnhZNHJUcm5GOWFDT0NpaHFyOU1CejMyMG1oZ01jSjBQVWlTbDRfdnp1NXl3NUVYTjM5LXlr?oc=5",
-      "date": "Wed, 16 Dec 2026 13:29:00 GMT",
-      "formattedDate": "16.12.2026, 15:29",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "שנתיים להשקת קרנות הביטקוין בישראל: המשקיעים איבדו יותר ממחצית מכספם - כלכליסט",
-      "summary": "שנתיים להשקת קרנות הביטקוין בישראל: המשקיעים איבדו יותר ממחצית מכספם כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zbzhqQjdxZFNaWkpwQ0FiWTBqZnZ3TXA0T0tsWHFWcmpMM3hoSHBOVDJhZk1lLV9BM3QyTkRYQU8zZklFV285a2ZRbGhRQWIwZnNZSV9jOEhxMzNJS2ZxVHJOZw?oc=5",
-      "date": "Mon, 21 Dec 2026 13:46:00 GMT",
-      "formattedDate": "21.12.2026, 15:46",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "הדולר מתחזק קלות בעולם - ומאבד גובה בישראל: על 3.32 שקלים - כ��כליסט",
-      "summary": "הדולר מתחזק קלות בעולם - ומאבד גובה בישראל: על 3.32 שקלים כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hLVZjd1h0bkpYZkpWeHVBSmxUajZobmFleS1Lc2tQd1BKcVVSS25Va0tsVksxTUF6R1gzckkxeWV5WE5DYm16RXNuWTMzbVpuMEVnV3oxQWZZWHpBZ0dkSWxB?oc=5",
-      "date": "Wed, 23 Dec 2026 08:02:00 GMT",
-      "formattedDate": "23.12.2026, 10:02",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
