@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://googletagmanager.com https://*.googletagmanager.com https://google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://connect.facebook.net https://facebook.com https://*.facebook.com https://facebook.net https://*.facebook.net https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com https://cdn.jsdelivr.net https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://tradingview-widget.com https://*.tradingview-widget.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://tradingview-widget.com https://*.tradingview-widget.com https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com; img-src 'self' data: blob: https:; connect-src 'self' https://google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://googletagmanager.com https://*.googletagmanager.com https://google.com https://*.google.com https://google.co.il https://*.google.co.il https://facebook.com https://*.facebook.com https://facebook.net https://*.facebook.net https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://tradingview-widget.com https://*.tradingview-widget.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://buy.passportcard.co.il https://digital.harel-group.co.il; frame-src 'self' https://googletagmanager.com https://*.googletagmanager.com https://google.com https://*.google.com https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://tradingview-widget.com https://*.tradingview-widget.com https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com https://www.facebook.com; media-src 'self' https: blob:; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me https://api.whatsapp.com https://www.facebook.com; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
         <!-- Google Consent Mode v2 (Israeli Privacy Protection Law Amendment 13 / GDPR Default: Denied) -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -16,8 +18,8 @@
             hasAnalytics = true;
             hasMarketing = true;
           } else if (consent === 'custom') {
-            hasAnalytics = !!prefs.analytics;
-            hasMarketing = !!prefs.marketing;
+            hasAnalytics = !!(prefs && prefs.analytics === true);
+            hasMarketing = !!(prefs && prefs.marketing === true);
           }
         } catch(e) {}
 
@@ -33,41 +35,47 @@
       })();
     </script>
 
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-5WGJH8GW');</script>
-    <!-- End Google Tag Manager -->
-
-    <!-- Google tag (gtag.js) - Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JSQCTTDWQ2"></script>
+    <!-- Tracking tags are downloaded only after the visitor approves cookies -->
     <script>
-      gtag('js', new Date());
-      gtag('config', 'G-JSQCTTDWQ2');
-    </script>
+    (function() {
+        var loaded = {};
+        function addScript(key, src) {
+            if (loaded[key]) return;
+            loaded[key] = true;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = src;
+            document.head.appendChild(s);
+        }
 
-    <!-- Meta Pixel Code (Conditional on User Cookie Consent) -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
+        // Meta Pixel stub: queues calls, downloads nothing until marketing consent
+        if (!window.fbq) {
+            var n = window.fbq = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+            if (!window._fbq) window._fbq = n;
+            n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+        }
 
-    // Revoke tracking until user explicitly accepts cookies
-    if (!window._ibs_has_marketing_consent) {
-        fbq('consent', 'revoke');
-    } else {
-        fbq('consent', 'grant');
-        fbq('track', 'PageView');
-        window._ibs_fbq_pageview_tracked = true;
-    }
-    fbq('init', '1107839165024404');
+        // Called here for returning visitors, and by cookie-consent.js on every choice
+        window._ibsLoadTags = function(analytics, marketing) {
+            if ((analytics || marketing) && !loaded.gtm) {
+                window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+                addScript('gtm', 'https://www.googletagmanager.com/gtm.js?id=GTM-5WGJH8GW');
+            }
+            if (analytics && !loaded.ga) {
+                gtag('js', new Date());
+                gtag('config', 'G-JSQCTTDWQ2');
+                addScript('ga', 'https://www.googletagmanager.com/gtag/js?id=G-JSQCTTDWQ2');
+            }
+            if (marketing && !loaded.fb) {
+                fbq('consent', 'grant');
+                fbq('init', '1107839165024404');
+                fbq('track', 'PageView');
+                window._ibs_fbq_pageview_tracked = true;
+                addScript('fb', 'https://connect.facebook.net/en_US/fbevents.js');
+            }
+        };
+        window._ibsLoadTags(window._ibs_has_analytics_consent, window._ibs_has_marketing_consent);
+    })();
 
     // Auto-track WhatsApp, Phone, and Lead Clicks for Meta Ads Retargeting ONLY if marketing consent is active
     document.addEventListener('DOMContentLoaded', function() {
@@ -102,10 +110,7 @@
         });
     });
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1107839165024404&ev=PageView&noscript=1"
-    / alt="" aria-hidden="true"></noscript>
-    <!-- End Meta Pixel Code -->
+    <!-- End tracking tags -->
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1403,10 +1408,6 @@
 <body>
     <a href="#main-content" class="skip-link">דלג לתוכן המרכזי</a>
 
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WGJH8GW"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
 
     <!-- Accessibility Bar -->
     <button class="accessibility-btn" onclick="toggleAccessibilityMenu(event)" title="תפריט נגישות" aria-label="פתיחת תפריט נגישות" aria-expanded="false" id="accessibilityBtn">
@@ -1441,8 +1442,8 @@
                     <li><a href="insurance.html">ביטוח חיים ובריאות</a></li>
                     <li><a href="travel.html">ביטוח נסיעות לחו"ל</a></li>
                     <li><a href="agents.html">סוכני IBS</a></li>
-                    <li><a href="https://surense.com/app/p/06WNGLU" target="_blank" style="color: var(--accent-color); font-weight: 700;">בדיקת תיק חינם</a></li>
-                    <li><a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" style="background-color: #4285F4; color: white; padding: 6px 14px; border-radius: 20px; font-weight: bold;"><i class="fa-regular fa-calendar"></i> קבע פגישה</a></li>
+                    <li><a href="https://surense.com/app/p/06WNGLU" target="_blank" rel="noopener noreferrer" style="color: var(--accent-color); font-weight: 700;">בדיקת תיק חינם</a></li>
+                    <li><a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" rel="noopener noreferrer" style="background-color: #4285F4; color: white; padding: 6px 14px; border-radius: 20px; font-weight: bold;"><i class="fa-regular fa-calendar"></i> קבע פגישה</a></li>
                     <li><a href="tel:0586603010" style="background-color: var(--accent-color); color: white; padding: 6px 14px; border-radius: 20px; font-weight: bold;"><i class="fa-solid fa-phone"></i> 058-660-3010</a></li>
                 </ul>
             </nav>
@@ -2055,7 +2056,7 @@
                     </div>
                 </div>
 
-                <a href="https://surense.com/app/p/06WNGLU" target="_blank" style="background: var(--primary-color); color: white; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 700; text-align: center; display: block; transition: background 0.2s;">
+                <a href="https://surense.com/app/p/06WNGLU" target="_blank" rel="noopener noreferrer" style="background: var(--primary-color); color: white; padding: 12px; border-radius: 8px; text-decoration: none; font-weight: 700; text-align: center; display: block; transition: background 0.2s;">
                     בדיקת תיק פנסיוני דיגיטלית חינם <i class="fa-solid fa-arrow-left"></i>
                 </a>
             </div>
@@ -2189,8 +2190,8 @@
                 <h4 style="color: var(--primary-color); margin-bottom: 0.5rem; font-size: 1.2rem;">רוצה לבדוק את התאמת מסלול ההשקעה בתיק האישי שלך?</h4>
                 <p style="color: #64748b; font-size: 0.95rem;">צוות IBS ישמח לבצע עבורך בדיקה מקצועית, שקופה ואובייקטיבית ללא עלות.</p>
                 <div class="modal-cta-buttons">
-                    <a href="https://surense.com/app/p/06WNGLU" target="_blank" style="background: var(--accent-color); color: white; padding: 10px 22px; border-radius: 20px; font-weight: 700; text-decoration: none;">בדיקת תיק דיגיטלית</a>
-                    <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A0%D7%95%D7%9F%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%9B%D7%AA%D7%91%D7%94%20%D7%91%D7%A2%D7%99%D7%AA%D7%95%D7%9F%20%D7%A9%D7%95%D7%A7%20%D7%94%D7%94%D7%95%D7%9F%20%D7%A9%D7%9C%D7%9B%D7%9D%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%AA%D7%99%D7%99%D7%A2%D7%A5" target="_blank" style="background: #25d366; color: white; padding: 10px 22px; border-radius: 20px; font-weight: 700; text-decoration: none;"><i class="fa-brands fa-whatsapp"></i> ייעוץ אישי בוואטסאפ</a>
+                    <a href="https://surense.com/app/p/06WNGLU" target="_blank" rel="noopener noreferrer" style="background: var(--accent-color); color: white; padding: 10px 22px; border-radius: 20px; font-weight: 700; text-decoration: none;">בדיקת תיק דיגיטלית</a>
+                    <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A0%D7%95%D7%9F%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%9B%D7%AA%D7%91%D7%94%20%D7%91%D7%A2%D7%99%D7%AA%D7%95%D7%9F%20%D7%A9%D7%95%D7%A7%20%D7%94%D7%94%D7%95%D7%9F%20%D7%A9%D7%9C%D7%9B%D7%9D%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%AA%D7%99%D7%99%D7%A2%D7%A5" target="_blank" rel="noopener noreferrer" style="background: #25d366; color: white; padding: 10px 22px; border-radius: 20px; font-weight: 700; text-decoration: none;"><i class="fa-brands fa-whatsapp"></i> ייעוץ אישי בוואטסאפ</a>
                 </div>
             </div>
         </div>
@@ -2253,13 +2254,13 @@
 
     <!-- Floating Action Buttons -->
     <div class="floating-container">
-        <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A0%D7%95%D7%9F%2C%20%D7%90%D7%A0%D7%99%20%D7%A4%D7%95%D7%A0%D7%94%20%D7%9E%D7%A2%D7%99%D7%AA%D7%95%D7%9F%20%D7%A9%D7%95%D7%A7%20%D7%94%D7%94%D7%95%D7%9F%20%D7%A9%D7%9C%20IBS" class="floating-btn whatsapp-float" target="_blank" title="שלח וואטסאפ" aria-label="שלח וואטסאפ">
+        <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A0%D7%95%D7%9F%2C%20%D7%90%D7%A0%D7%99%20%D7%A4%D7%95%D7%A0%D7%94%20%D7%9E%D7%A2%D7%99%D7%AA%D7%95%D7%9F%20%D7%A9%D7%95%D7%A7%20%D7%94%D7%94%D7%95%D7%9F%20%D7%A9%D7%9C%20IBS" class="floating-btn whatsapp-float" target="_blank" rel="noopener noreferrer" title="שלח וואטסאפ" aria-label="שלח וואטסאפ">
             <i class="fa-brands fa-whatsapp"></i>
         </a>
         <button onclick="downloadVCard()" class="floating-btn vcard-float" title="שמור איש קשר" aria-label="שמור איש קשר">
             <i class="fa-solid fa-address-card"></i>
         </button>
-        <a href="https://calendar.app.google/NXSunujKqCn7ag2J9" class="floating-btn calendar-float" target="_blank" title="קבע פגישה ביומן" aria-label="קבע פגישה ביומן">
+        <a href="https://calendar.app.google/NXSunujKqCn7ag2J9" class="floating-btn calendar-float" target="_blank" rel="noopener noreferrer" title="קבע פגישה ביומן" aria-label="קבע פגישה ביומן">
             <i class="fa-regular fa-calendar-check"></i>
         </a>
     </div>
@@ -2742,41 +2743,127 @@ END:VCARD`;
         }
 
         // 9. Load Real News Updates from assets/market_news.json
+        // All remote JSON fields are treated as untrusted text: every value is
+        // validated and HTML-escaped before it reaches innerHTML.
         let calcalistData = null;
+
+        function escapeHtml(value) {
+            return String(value == null ? '' : value)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function safeText(value, maxLen) {
+            return String(value == null ? '' : value)
+                .replace(/[\u0000-\u001F\u007F]/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim()
+                .slice(0, maxLen || 400);
+        }
+
+        function safeUrl(value) {
+            const fallback = 'https://www.calcalist.co.il/market';
+            try {
+                const raw = String(value == null ? '' : value).trim();
+                if (!raw) return fallback;
+                const parsed = new URL(raw, 'https://www.calcalist.co.il/');
+                if (parsed.protocol !== 'https:') return fallback;
+                return parsed.href;
+            } catch (err) {
+                return fallback;
+            }
+        }
+
+        function safeColor(value, fallback) {
+            const v = String(value == null ? '' : value).trim();
+            return /^#[0-9a-fA-F]{6}$/.test(v) ? v : (fallback || '#dc2626');
+        }
+
+        function safeCategoryKey(value) {
+            const v = String(value == null ? '' : value).trim();
+            return /^[a-z][a-z0-9_-]{0,23}$/.test(v) ? v : 'wallstreet';
+        }
+
+        function sanitizeStory(item) {
+            if (!item || typeof item !== 'object') return null;
+            const title = safeText(item.title, 180);
+            if (!title) return null;
+            const category = safeText(item.category, 60) || 'כלכליסט | שוק ההון';
+            const summary = safeText(item.summary, 420);
+            return {
+                title: title,
+                summary: summary,
+                link: safeUrl(item.link),
+                formattedDate: safeText(item.formattedDate, 60) || 'מהדורה יומית',
+                category: category,
+                categoryKey: safeCategoryKey(item.categoryKey),
+                badgeColor: safeColor(item.badgeColor, '#dc2626'),
+                keywords: safeText(title + ' ' + category, 300)
+            };
+        }
 
         async function loadMarketNewsJson(forceAlert = false) {
             try {
                 const response = await fetch('assets/market_news.json?t=' + Date.now());
                 if (!response.ok) return;
-                const data = await response.json();
-                calcalistData = data;
+                const raw = await response.json();
+                if (!raw || typeof raw !== 'object') return;
+
+                const leadStory = sanitizeStory(raw.lead_story);
+                const sideStories = Array.isArray(raw.side_stories)
+                    ? raw.side_stories.map(sanitizeStory).filter(Boolean).slice(0, 6)
+                    : [];
+                const articles = Array.isArray(raw.articles)
+                    ? raw.articles.map(sanitizeStory).filter(Boolean).slice(0, 30)
+                    : [];
+
+                calcalistData = {
+                    lead_story: leadStory,
+                    side_stories: sideStories,
+                    articles: articles
+                };
 
                 // 1. Update Breaking News Ticker
-                if (data.breaking_news && data.breaking_news.length > 0) {
-                    breakingItems = data.breaking_news.map(item => (typeof item === 'string' ? item : item.title || ''));
-                    currentBreakingIdx = 0;
-                    updateBreakingText();
+                if (Array.isArray(raw.breaking_news)) {
+                    const items = raw.breaking_news
+                        .map(item => safeText(typeof item === 'string' ? item : (item && item.title) || '', 180))
+                        .filter(Boolean)
+                        .slice(0, 12);
+                    if (items.length > 0) {
+                        breakingItems = items;
+                        currentBreakingIdx = 0;
+                        updateBreakingText();
+                    }
                 }
 
-                // 2. Update Timestamp
+                // 2. Update Timestamp (built with DOM nodes, never innerHTML)
                 const timeEl = document.getElementById('calcalistLastUpdatedStr');
-                if (timeEl && data.formatted_updated) {
-                    timeEl.innerHTML = `<i class="fa-regular fa-clock"></i> עודכן: ${data.formatted_updated}`;
+                const updatedLabel = safeText(raw.formatted_updated, 80);
+                if (timeEl && updatedLabel) {
+                    timeEl.textContent = '';
+                    const icon = document.createElement('i');
+                    icon.className = 'fa-regular fa-clock';
+                    icon.setAttribute('aria-hidden', 'true');
+                    timeEl.appendChild(icon);
+                    timeEl.appendChild(document.createTextNode(' עודכן: ' + updatedLabel));
                 }
 
                 // 3. Render Calcalist Lead Article
-                if (data.lead_story) {
-                    renderCalcalistLead(data.lead_story);
+                if (leadStory) {
+                    renderCalcalistLead(leadStory);
                 }
 
                 // 4. Render Calcalist Side Articles
-                if (data.side_stories && data.side_stories.length > 0) {
-                    renderCalcalistSide(data.side_stories);
+                if (sideStories.length > 0) {
+                    renderCalcalistSide(sideStories);
                 }
 
                 // 5. Render Calcalist Articles Grid
-                if (data.articles && data.articles.length > 0) {
-                    renderCalcalistGrid(data.articles);
+                if (articles.length > 0) {
+                    renderCalcalistGrid(articles);
                 }
 
                 if (forceAlert) {
@@ -2791,26 +2878,26 @@ END:VCARD`;
             const container = document.getElementById('calcalistLeadContainer');
             if (!container) return;
             container.innerHTML = `
-                <article class="calcalist-lead-box" data-category="${item.categoryKey || 'wallstreet'}" data-keywords="${item.title} ${item.category || ''}">
+                <article class="calcalist-lead-box" data-category="${escapeHtml(item.categoryKey || 'wallstreet')}" data-keywords="${escapeHtml(item.title)} ${escapeHtml(item.category || '')}">
                     <div>
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.9rem;">
                             <span class="calcalist-badge" style="background: ${item.badgeColor ? item.badgeColor + '18' : '#fee2e2'}; color: ${item.badgeColor || '#991b1b'};">
-                                <i class="fa-solid fa-newspaper"></i> ${item.category || 'כלכליסט | כתבה ראשית'}
+                                <i class="fa-solid fa-newspaper"></i> ${escapeHtml(item.category || 'כלכליסט | כתבה ראשית')}
                             </span>
-                            <span style="font-size: 0.82rem; color: #94a3b8;"><i class="fa-regular fa-clock"></i> ${item.formattedDate || 'מהדורה יומית'}</span>
+                            <span style="font-size: 0.82rem; color: #94a3b8;"><i class="fa-regular fa-clock"></i> ${escapeHtml(item.formattedDate || 'מהדורה יומית')}</span>
                         </div>
                         <h3 style="font-size: 1.55rem; font-weight: 900; color: #1e293b; line-height: 1.35; margin-bottom: 1rem; cursor: pointer;" onclick="openItemCalcalistModal(0, 'lead')">
-                            ${item.title}
+                            ${escapeHtml(item.title)}
                         </h3>
                         <p style="font-size: 1.02rem; color: #475569; line-height: 1.7; margin-bottom: 1.5rem;">
-                            ${item.summary}
+                            ${escapeHtml(item.summary)}
                         </p>
                     </div>
                     <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #fee2e2; padding-top: 1.2rem; flex-wrap: wrap; gap: 10px;">
                         <span style="font-size: 0.85rem; color: #991b1b; font-weight: 700;">מקור: עיתון כלכליסט - שוק ההון</span>
                         <div style="display: flex; gap: 10px;">
                             <button class="card-btn" style="color: #64748b;" onclick="openItemCalcalistModal(0, 'lead')">קריאה מהירה <i class="fa-solid fa-eye"></i></button>
-                            <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="background: #cc0000; color: white; padding: 8px 18px; border-radius: 20px; font-weight: 700; text-decoration: none; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 6px;">
+                            <a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer" style="background: #cc0000; color: white; padding: 8px 18px; border-radius: 20px; font-weight: 700; text-decoration: none; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 6px;">
                                 קרא באתר כלכליסט <i class="fa-solid fa-arrow-left"></i>
                             </a>
                         </div>
@@ -2823,24 +2910,24 @@ END:VCARD`;
             const container = document.getElementById('calcalistSideContainer');
             if (!container) return;
             container.innerHTML = sideStories.map((item, idx) => `
-                <article class="calcalist-side-box" data-category="${item.categoryKey || 'wallstreet'}" data-keywords="${item.title} ${item.category || ''}" onclick="openItemCalcalistModal(${idx}, 'side')">
+                <article class="calcalist-side-box" data-category="${escapeHtml(item.categoryKey || 'wallstreet')}" data-keywords="${escapeHtml(item.title)} ${escapeHtml(item.category || '')}" onclick="openItemCalcalistModal(${idx}, 'side')">
                     <div>
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
                             <span class="calcalist-badge" style="font-size: 0.72rem; padding: 2px 8px; background: ${item.badgeColor ? item.badgeColor + '18' : '#fee2e2'}; color: ${item.badgeColor || '#991b1b'};">
-                                ${item.category || 'כלכליסט שוק ההון'}
+                                ${escapeHtml(item.category || 'כלכליסט שוק ההון')}
                             </span>
-                            <span style="font-size: 0.78rem; color: #94a3b8;"><i class="fa-regular fa-clock"></i> ${item.formattedDate || ''}</span>
+                            <span style="font-size: 0.78rem; color: #94a3b8;"><i class="fa-regular fa-clock"></i> ${escapeHtml(item.formattedDate || '')}</span>
                         </div>
                         <h4 style="font-size: 1.15rem; font-weight: 800; color: #1e293b; line-height: 1.4; margin-bottom: 0.6rem;">
-                            ${item.title}
+                            ${escapeHtml(item.title)}
                         </h4>
                         <p style="font-size: 0.88rem; color: #64748b; line-height: 1.5; margin-bottom: 0.8rem;">
-                            ${item.summary}
+                            ${escapeHtml(item.summary)}
                         </p>
                     </div>
                     <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #f1f5f9; padding-top: 0.6rem; font-size: 0.82rem;">
                         <span style="color: #94a3b8;">כלכליסט</span>
-                        <a href="${item.link}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" style="color: #cc0000; font-weight: 700; text-decoration: none;">
+                        <a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" style="color: #cc0000; font-weight: 700; text-decoration: none;">
                             קרא עוד <i class="fa-solid fa-arrow-left"></i>
                         </a>
                     </div>
@@ -2852,19 +2939,19 @@ END:VCARD`;
             const container = document.getElementById('calcalistArticlesGrid');
             if (!container) return;
             container.innerHTML = articles.map((item, idx) => `
-                <article class="calcalist-card" data-category="${item.categoryKey || 'wallstreet'}" data-keywords="${item.title} ${item.category || ''}">
+                <article class="calcalist-card" data-category="${escapeHtml(item.categoryKey || 'wallstreet')}" data-keywords="${escapeHtml(item.title)} ${escapeHtml(item.category || '')}">
                     <div class="card-top-bar">
                         <span class="calcalist-badge" style="background: ${item.badgeColor ? item.badgeColor + '15' : '#fee2e2'}; color: ${item.badgeColor || '#991b1b'};">
-                            <i class="fa-solid fa-newspaper"></i> ${item.category || 'כלכליסט שוק ההון'}
+                            <i class="fa-solid fa-newspaper"></i> ${escapeHtml(item.category || 'כלכליסט שוק ההון')}
                         </span>
-                        <span class="card-read-time"><i class="fa-regular fa-clock"></i> ${item.formattedDate || 'מהדורה יומית'}</span>
+                        <span class="card-read-time"><i class="fa-regular fa-clock"></i> ${escapeHtml(item.formattedDate || 'מהדורה יומית')}</span>
                     </div>
                     <div class="card-body">
                         <h4 class="card-title" onclick="openItemCalcalistModal(${idx}, 'grid')">
-                            ${item.title}
+                            ${escapeHtml(item.title)}
                         </h4>
                         <p class="card-excerpt">
-                            ${item.summary}
+                            ${escapeHtml(item.summary)}
                         </p>
                         <div class="card-footer">
                             <span class="card-date" style="color: #cc0000; font-weight: 700;">מדור שוק ההון</span>
@@ -2872,7 +2959,7 @@ END:VCARD`;
                                 <button class="card-btn" style="color: #64748b; font-size: 0.85rem;" onclick="openItemCalcalistModal(${idx}, 'grid')">
                                     תקציר <i class="fa-solid fa-eye"></i>
                                 </button>
-                                <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="card-btn" style="color: #cc0000; font-weight: 800;">
+                                <a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer" class="card-btn" style="color: #cc0000; font-weight: 800;">
                                     לכתבה <i class="fa-solid fa-arrow-left"></i>
                                 </a>
                             </div>
@@ -2904,22 +2991,22 @@ END:VCARD`;
             document.getElementById('modalTitle').innerText = item.title;
             document.getElementById('modalMeta').innerHTML = `
                 <span><i class="fa-solid fa-newspaper" style="color: #cc0000;"></i> מקור: מדור שוק ההון, עיתון כלכליסט</span>
-                <span><i class="fa-regular fa-calendar"></i> ${item.formattedDate || 'מהדורה יומית'}</span>
+                <span><i class="fa-regular fa-calendar"></i> ${escapeHtml(item.formattedDate || 'מהדורה יומית')}</span>
             `;
             document.getElementById('modalBody').innerHTML = `
                 <div style="background: #fef2f2; border-right: 4px solid #ef4444; padding: 1.2rem; border-radius: 8px; margin-bottom: 1.5rem;">
                     <p style="font-size: 1.15rem; font-weight: 800; color: #991b1b; line-height: 1.5; margin: 0;">
-                        ${item.title}
+                        ${escapeHtml(item.title)}
                     </p>
                 </div>
                 <p style="font-size: 1.05rem; line-height: 1.8; color: #334155; margin-bottom: 2rem;">
-                    ${item.summary}
+                    ${escapeHtml(item.summary)}
                 </p>
                 <div style="padding: 1.5rem; background: #f8fafc; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center;">
                     <p style="font-size: 0.95rem; color: #64748b; margin-bottom: 1.2rem;">
                         הכתבה פורסמה במקור במדור שוק ההון של עיתון 'כלכליסט'. לצפייה בדיווח המלא, בגרפים ובתגובות:
                     </p>
-                    <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="background: #cc0000; color: white; padding: 12px 28px; border-radius: 30px; font-weight: 800; text-decoration: none; font-size: 1.05rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(204,0,0,0.3);">
+                    <a href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer" style="background: #cc0000; color: white; padding: 12px 28px; border-radius: 30px; font-weight: 800; text-decoration: none; font-size: 1.05rem; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(204,0,0,0.3);">
                         <i class="fa-solid fa-arrow-up-right-from-square"></i> מעבר לקריאת הכתבה המלאה באתר כלכליסט
                     </a>
                 </div>

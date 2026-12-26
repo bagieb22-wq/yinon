@@ -4,24 +4,74 @@ const https = require('https');
 const fs = require('fs');
 const path = require('path');
 
-function unescapeHtml(text) {
+function decodeHtmlEntities(text) {
     if (!text) return '';
-    return text
+    return String(text)
+        .replace(/&#x([0-9a-fA-F]+);/g, (m, hex) => {
+            const code = parseInt(hex, 16);
+            return Number.isFinite(code) && code > 0 && code <= 0x10FFFF ? String.fromCodePoint(code) : ' ';
+        })
+        .replace(/&#([0-9]+);/g, (m, dec) => {
+            const code = parseInt(dec, 10);
+            return Number.isFinite(code) && code > 0 && code <= 0x10FFFF ? String.fromCodePoint(code) : ' ';
+        })
         .replace(/&quot;/g, '"')
-        .replace(/&amp;/g, '&')
+        .replace(/&apos;/g, "'")
         .replace(/&#39;/g, "'")
         .replace(/&lt;/g, '<')
         .replace(/&gt;/g, '>')
-        .replace(/&nbsp;/g, ' ');
+        .replace(/&nbsp;/g, ' ')
+        .replace(/&amp;/g, '&');
 }
 
-function stripHtml(text) {
+// Turns any RSS text/HTML fragment into plain, single-line text.
+// Angle brackets and control characters are removed AFTER decoding entities,
+// so encoded payloads such as &lt;script&gt; can never survive.
+function stripHtml(text, maxLength) {
     if (!text) return '';
-    let unescaped = unescapeHtml(text);
-    let stripped = unescaped.replace(/<[^>]*>/g, ' ');
-    stripped = stripped.replace(/\s+/g, ' ').trim();
-    stripped = stripped.replace(/\s*-\s*calcalist$/i, '').replace(/calcalist$/i, '').trim();
-    return stripped;
+    let decoded = decodeHtmlEntities(String(text)).replace(/&nbsp;/g, ' ');
+    decoded = decoded.replace(/<!\[CDATA\[|\]\]>/g, ' ');
+    decoded = decoded.replace(/<[^>]*>/g, ' ');
+    decoded = decoded.replace(/[<>]/g, ' ');
+    decoded = decoded.replace(/[\u0000-\u001F\u007F\u200B-\u200F\u202A-\u202E\u2066-\u2069]/g, ' ');
+    decoded = decoded.replace(/\s+/g, ' ').trim();
+    decoded = decoded.replace(/\s*-\s*calcalist$/i, '').replace(/calcalist$/i, '').trim();
+    const limit = maxLength || 300;
+    if (decoded.length > limit) decoded = decoded.slice(0, limit - 1).trim() + '…';
+    return decoded;
+}
+
+const FALLBACK_LINK = 'https://www.calcalist.co.il/market';
+const ALLOWED_LINK_HOSTS = new Set([
+    'news.google.com',
+    'www.calcalist.co.il',
+    'calcalist.co.il',
+    'www.google.com',
+    'google.com'
+]);
+
+function cleanLink(value) {
+    if (!value) return FALLBACK_LINK;
+    try {
+        let raw = decodeHtmlEntities(String(value)).replace(/<!\[CDATA\[|\]\]>/g, '').trim();
+        const parsed = new URL(raw);
+        if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return FALLBACK_LINK;
+        if (parsed.username || parsed.password) return FALLBACK_LINK;
+        const host = parsed.hostname.toLowerCase();
+        if (!ALLOWED_LINK_HOSTS.has(host)) return FALLBACK_LINK;
+        return parsed.href;
+    } catch (e) {
+        return FALLBACK_LINK;
+    }
+}
+
+function safeIsoDate(pubDateStr) {
+    try {
+        const d = new Date(pubDateStr);
+        return isNaN(d.getTime()) ? '' : d.toISOString();
+    } catch (e) {
+        return '';
+    }
 }
 
 function getCategoryInfo(title) {
@@ -59,15 +109,32 @@ function fetchCalcalistNews() {
     console.log('Fetching live Calcalist Capital Market articles...');
     const query = 'site:calcalist.co.il ("שוק ההון" OR "בורסה" OR "מניות" OR "נדלן" OR "מדד" OR "ריבית" OR "קרן" OR "דיור")';
     const url = 'https://news.google.com/rss/search?q=' + encodeURIComponent(query) + '&hl=he&gl=IL&ceid=IL:he';
+    const MAX_XML_BYTES = 5 * 1024 * 1024;
 
     const req = https.get(url, {
         headers: {
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
         }
     }, (res) => {
+        if (res.statusCode !== 200) {
+            console.error(`Calcalist RSS returned HTTP ${res.statusCode}, keeping existing market_news.json`);
+            res.resume();
+            return;
+        }
         let xml = '';
-        res.on('data', chunk => xml += chunk);
+        let size = 0;
+        res.setEncoding('utf8');
+        res.on('data', chunk => {
+            size += Buffer.byteLength(chunk, 'utf8');
+            if (size > MAX_XML_BYTES) {
+                console.error('Calcalist RSS response too large, aborting.');
+                req.destroy();
+                return;
+            }
+            xml += chunk;
+        });
         res.on('end', () => {
+            if (!xml) return;
             const itemMatches = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
             console.log(`Found ${itemMatches.length} raw articles from Calcalist RSS.`);
 
@@ -79,17 +146,16 @@ function fetchCalcalistNews() {
                 const descMatch = item.match(/<description>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/description>/i);
 
                 const rawTitle = titleMatch ? titleMatch[1] : '';
-                const cleanTitle = stripHtml(rawTitle);
+                const cleanTitle = stripHtml(rawTitle, 180);
 
                 const rawDesc = descMatch ? descMatch[1] : '';
-                const cleanDesc = stripHtml(rawDesc);
+                let finalSummary = stripHtml(rawDesc, 420);
 
-                const link = linkMatch ? linkMatch[1] : 'https://www.calcalist.co.il/market';
-                const pubDate = dateMatch ? dateMatch[1] : '';
+                const link = cleanLink(linkMatch ? linkMatch[1] : '');
+                const pubDate = dateMatch ? String(dateMatch[1]).trim().slice(0, 80) : '';
 
                 if (cleanTitle && cleanTitle.length > 8 && !parsed.some(p => p.title === cleanTitle)) {
                     const catInfo = getCategoryInfo(cleanTitle);
-                    let finalSummary = cleanDesc;
                     if (!finalSummary || finalSummary === cleanTitle) {
                         finalSummary = `דיווח שוטף ומבזק ישיר ממדורי שוק ההון, המסחר והבורסה של עיתון 'כלכליסט'. לחצו לקריאת הידיעה המלאה באתר כלכליסט.`;
                     }
@@ -98,7 +164,7 @@ function fetchCalcalistNews() {
                         title: cleanTitle,
                         summary: finalSummary,
                         link: link,
-                        date: pubDate,
+                        date: safeIsoDate(pubDate),
                         formattedDate: formatHebrewDate(pubDate),
                         category: catInfo.categoryName,
                         categoryKey: catInfo.categoryKey,
@@ -130,6 +196,10 @@ function fetchCalcalistNews() {
         });
     });
 
+    req.setTimeout(25000, () => {
+        console.error('Error fetching Calcalist news: request timed out');
+        req.destroy();
+    });
     req.on('error', err => {
         console.error('Error fetching Calcalist news:', err.message);
     });

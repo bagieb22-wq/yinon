@@ -8,6 +8,16 @@
     var STORAGE_KEY = 'ibs_cookie_consent';
     var DATE_KEY = 'ibs_cookie_consent_date';
     var PREFS_KEY = 'ibs_cookie_preferences';
+    var activeEscHandler = null;
+    var lastFocusedEl = null;
+
+    // Storage can throw (private mode / blocked cookies) - never let it break the page.
+    function storageGet(key) {
+        try { return window.localStorage.getItem(key); } catch (e) { return null; }
+    }
+    function storageSet(key, value) {
+        try { window.localStorage.setItem(key, value); } catch (e) {}
+    }
 
     // Expose global function immediately so clicks never fail
     window.openCookieSettings = function() {
@@ -421,7 +431,7 @@
 
     function initCookieConsent() {
         injectStyles();
-        var existingConsent = localStorage.getItem(STORAGE_KEY);
+        var existingConsent = storageGet(STORAGE_KEY);
         if (!existingConsent) {
             // First visit: strictly enforce denial until user approves
             applyConsent({ analytics: false, marketing: false });
@@ -451,7 +461,7 @@
                 <button type="button" class="ibs-cookie-close" id="ibs-cookie-x" aria-label="סגירה">&times;</button>
             </div>
             <p class="ibs-cookie-text">
-                באתר <strong>IBS סוכנות לביטוח ופיננסים</strong> אנו משתמשים בעוגיות הכרחיות לפעילות האתר וכן בכלי מדידה וניתוח (כגון Google Analytics ו-Meta Pixel) כדי להבטיח גלישה מאובטחת, לשפר את השירות ולהציג תכנים מותאמים. למידע נוסף עיין/י ב<a href="privacy.html" target="_blank">מדיניות הפרטיות והעוגיות</a>.
+                באתר <strong>IBS סוכנות לביטוח ופיננסים</strong> אנו משתמשים בעוגיות הכרחיות לפעילות האתר וכן בכלי מדידה וניתוח (כגון Google Analytics ו-Meta Pixel) כדי להבטיח גלישה מאובטחת, לשפר את השירות ולהציג תכנים מותאמים. למידע נוסף עיין/י ב<a href="privacy.html" target="_blank" rel="noopener noreferrer">מדיניות הפרטיות והעוגיות</a>.
             </p>
             <div class="ibs-cookie-actions">
                 <button type="button" class="ibs-btn-accept" id="ibs-accept-all">אישור כל העוגיות</button>
@@ -497,15 +507,22 @@
         }
     }
 
+    function removeBannerNow() {
+        var banner = document.getElementById('ibs-cookie-banner');
+        if (banner && banner.parentNode) {
+            banner.parentNode.removeChild(banner);
+        }
+    }
+
     // Open Centered Cookie Settings Modal
     function openModal() {
-        var banner = document.getElementById('ibs-cookie-banner');
-        if (banner && banner.parentNode) banner.parentNode.removeChild(banner);
+        // Already open (inline handler + delegated listener can both fire) - do not rebuild
+        if (document.getElementById('ibs-cookie-modal-overlay')) return;
 
-        var existing = document.getElementById('ibs-cookie-modal-overlay');
-        if (existing && existing.parentNode) existing.parentNode.removeChild(existing);
-
+        // Keep the floating banner in place underneath the modal so that cancelling
+        // (Escape / X / Cancel / backdrop click) returns the user to where they were.
         injectStyles();
+        lastFocusedEl = document.activeElement;
         try { document.body.style.overflow = 'hidden'; } catch(e) {}
 
         var prefs = getPreferences();
@@ -524,7 +541,7 @@
                 </div>
                 
                 <p class="ibs-modal-intro">
-                    אנו מכבדים את פרטיותך ומאפשרים לך לבחור אילו קובצי עוגיות יופעלו במהלך ביקורך באתר IBS. בחירתך תישמר בהתאם לחוק הגנת הפרטיות. לפרטים מלאים, קרא/י את <a href="privacy.html" target="_blank" style="color: #00a896; text-decoration: underline; font-weight: 700;">מדיניות הפרטיות המלאה</a>.
+                    אנו מכבדים את פרטיותך ומאפשרים לך לבחור אילו קובצי עוגיות יופעלו במהלך ביקורך באתר IBS. בחירתך תישמר בהתאם לחוק הגנת הפרטיות. לפרטים מלאים, קרא/י את <a href="privacy.html" target="_blank" rel="noopener noreferrer" style="color: #00a896; text-decoration: underline; font-weight: 700;">מדיניות הפרטיות המלאה</a>.
                 </p>
 
                 <!-- 1. Essential -->
@@ -606,6 +623,7 @@
             var analytics = document.getElementById('ibs-pref-analytics').checked;
             var marketing = document.getElementById('ibs-pref-marketing').checked;
             saveConsent('custom', { analytics: analytics, marketing: marketing });
+            removeBannerNow();
             closeModal();
             showToast('העדפות העוגיות שלך נשמרו בהצלחה');
         });
@@ -613,6 +631,7 @@
         // Accept All from modal
         document.getElementById('ibs-modal-accept-all').addEventListener('click', function() {
             saveConsent('all', { analytics: true, marketing: true });
+            removeBannerNow();
             closeModal();
             showToast('כל העוגיות אושרו בהצלחה');
         });
@@ -620,18 +639,25 @@
         // Essential only from modal
         document.getElementById('ibs-modal-essential-only').addEventListener('click', function() {
             saveConsent('essential', { analytics: false, marketing: false });
+            removeBannerNow();
             closeModal();
             showToast('נשמרו עוגיות הכרחיות בלבד');
         });
 
-        // Close on Escape key
-        function onEsc(e) {
-            if (e.key === 'Escape') {
-                closeModal();
-                document.removeEventListener('keydown', onEsc);
-            }
+        // Close on Escape key (single tracked handler, cleaned up on any close path)
+        if (activeEscHandler) {
+            document.removeEventListener('keydown', activeEscHandler);
+            activeEscHandler = null;
         }
-        document.addEventListener('keydown', onEsc);
+        activeEscHandler = function(e) {
+            if (e.key === 'Escape') closeModal();
+        };
+        document.addEventListener('keydown', activeEscHandler);
+
+        var focusTarget = document.getElementById('ibs-modal-save') || document.getElementById('ibs-modal-close-x');
+        if (focusTarget && typeof focusTarget.focus === 'function') {
+            setTimeout(function() { try { focusTarget.focus(); } catch (e) {} }, 40);
+        }
     }
 
     function closeModal() {
@@ -639,15 +665,38 @@
         if (overlay && overlay.parentNode) {
             overlay.parentNode.removeChild(overlay);
         }
+        if (activeEscHandler) {
+            document.removeEventListener('keydown', activeEscHandler);
+            activeEscHandler = null;
+        }
         try { document.body.style.overflow = ''; } catch(e) {}
+
+        // Closing without choosing (Escape / cancel / backdrop) must never leave the
+        // visitor without a way to give consent.
+        var storedConsent = null;
+        try { storedConsent = storageGet(STORAGE_KEY); } catch (e) { storedConsent = null; }
+        if (!storedConsent && !document.getElementById('ibs-cookie-banner')) {
+            showBanner();
+        }
+
+        if (lastFocusedEl && typeof lastFocusedEl.focus === 'function' && document.contains(lastFocusedEl)) {
+            try { lastFocusedEl.focus(); } catch (e) {}
+        } else {
+            var fallbackFocus = document.querySelector('.site-footer .ibs-open-cookie-settings, .footer-link-btn.ibs-open-cookie-settings');
+            if (fallbackFocus && typeof fallbackFocus.focus === 'function') {
+                try { fallbackFocus.focus(); } catch (e) {}
+            }
+        }
+        lastFocusedEl = null;
     }
 
     // Apply user consent to Google Analytics, Google Tag Manager & Meta Pixel
     function applyConsent(prefs) {
-        if (!prefs) prefs = { analytics: false, marketing: false };
+        if (!prefs || typeof prefs !== 'object') prefs = { analytics: false, marketing: false };
+        prefs = { analytics: prefs.analytics === true, marketing: prefs.marketing === true };
 
-        window._ibs_has_analytics_consent = !!prefs.analytics;
-        window._ibs_has_marketing_consent = !!prefs.marketing;
+        window._ibs_has_analytics_consent = prefs.analytics;
+        window._ibs_has_marketing_consent = prefs.marketing;
 
         // 1. Google Analytics / GTM Consent Mode v2
         if (typeof window.gtag === 'function') {
@@ -659,7 +708,12 @@
             });
         }
 
-        // 2. Meta / Facebook Pixel Consent API
+        // 2. Download the tracking tags only now, and only the approved kind
+        if (typeof window._ibsLoadTags === 'function') {
+            window._ibsLoadTags(prefs.analytics, prefs.marketing);
+        }
+
+        // 3. Meta / Facebook Pixel Consent API
         if (typeof window.fbq === 'function') {
             if (prefs.marketing) {
                 window.fbq('consent', 'grant');
@@ -674,24 +728,32 @@
     }
 
     function getPreferences() {
-        try {
-            var consent = localStorage.getItem(STORAGE_KEY);
-            if (consent === 'essential') return { analytics: false, marketing: false };
-            if (consent === 'all') return { analytics: true, marketing: true };
-            var raw = localStorage.getItem(PREFS_KEY);
-            if (raw) return JSON.parse(raw);
-        } catch(e) {}
+        var consent = storageGet(STORAGE_KEY);
+        if (consent === 'essential') return { analytics: false, marketing: false };
+        if (consent === 'all') return { analytics: true, marketing: true };
+        if (consent === 'custom') {
+            try {
+                var raw = storageGet(PREFS_KEY);
+                var parsed = raw ? JSON.parse(raw) : null;
+                return {
+                    analytics: !!(parsed && parsed.analytics === true),
+                    marketing: !!(parsed && parsed.marketing === true)
+                };
+            } catch (e) {}
+        }
         // Default under Amendment 13 / GDPR Opt-In: strictly false until explicit choice
         return { analytics: false, marketing: false };
     }
 
     function saveConsent(type, prefs) {
-        try {
-            localStorage.setItem(STORAGE_KEY, type);
-            localStorage.setItem(DATE_KEY, new Date().toISOString());
-            localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
-        } catch(e) {}
-        applyConsent(prefs);
+        var normalized = {
+            analytics: !!(prefs && prefs.analytics === true),
+            marketing: !!(prefs && prefs.marketing === true)
+        };
+        storageSet(STORAGE_KEY, type === 'all' || type === 'essential' || type === 'custom' ? type : 'custom');
+        storageSet(DATE_KEY, new Date().toISOString());
+        storageSet(PREFS_KEY, JSON.stringify(normalized));
+        applyConsent(normalized);
     }
 
     function showToast(text) {
@@ -700,7 +762,15 @@
 
         var toast = document.createElement('div');
         toast.id = 'ibs-cookie-toast';
-        toast.innerHTML = '<span>✓</span> <span>' + text + '</span>';
+        toast.setAttribute('role', 'status');
+        toast.setAttribute('aria-live', 'polite');
+        var iconSpan = document.createElement('span');
+        iconSpan.setAttribute('aria-hidden', 'true');
+        iconSpan.textContent = '✓';
+        var textSpan = document.createElement('span');
+        textSpan.textContent = String(text == null ? '' : text);
+        toast.appendChild(iconSpan);
+        toast.appendChild(textSpan);
         document.body.appendChild(toast);
 
         setTimeout(function() {
@@ -710,10 +780,6 @@
         }, 3200);
     }
 
-    // Expose global helper to reopen settings from anywhere
-    window.openCookieSettings = function() {
-        openModal();
-    };
 
     // Global Click Delegation - Ensures clicking "הגדרות עוגיות" ALWAYS works anywhere on the site
     document.addEventListener('click', function(e) {

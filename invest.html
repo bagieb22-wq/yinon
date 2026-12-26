@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://googletagmanager.com https://*.googletagmanager.com https://google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://connect.facebook.net https://facebook.com https://*.facebook.com https://facebook.net https://*.facebook.net https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com https://cdn.jsdelivr.net https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://tradingview-widget.com https://*.tradingview-widget.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://tradingview-widget.com https://*.tradingview-widget.com https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com; img-src 'self' data: blob: https:; connect-src 'self' https://google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://googletagmanager.com https://*.googletagmanager.com https://google.com https://*.google.com https://google.co.il https://*.google.co.il https://facebook.com https://*.facebook.com https://facebook.net https://*.facebook.net https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://tradingview-widget.com https://*.tradingview-widget.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://buy.passportcard.co.il https://digital.harel-group.co.il; frame-src 'self' https://googletagmanager.com https://*.googletagmanager.com https://google.com https://*.google.com https://tradingview.com https://*.tradingview.com https://s3.tradingview.com https://tradingview-widget.com https://*.tradingview-widget.com https://elfsight.com https://*.elfsight.com https://elfsightcdn.com https://*.elfsightcdn.com https://www.facebook.com; media-src 'self' https: blob:; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me https://api.whatsapp.com https://www.facebook.com; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
         <!-- Google Consent Mode v2 (Israeli Privacy Protection Law Amendment 13 / GDPR Default: Denied) -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -16,8 +18,8 @@
             hasAnalytics = true;
             hasMarketing = true;
           } else if (consent === 'custom') {
-            hasAnalytics = !!prefs.analytics;
-            hasMarketing = !!prefs.marketing;
+            hasAnalytics = !!(prefs && prefs.analytics === true);
+            hasMarketing = !!(prefs && prefs.marketing === true);
           }
         } catch(e) {}
 
@@ -33,41 +35,47 @@
       })();
     </script>
 
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-5WGJH8GW');</script>
-    <!-- End Google Tag Manager -->
-
-    <!-- Google tag (gtag.js) - Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JSQCTTDWQ2"></script>
+    <!-- Tracking tags are downloaded only after the visitor approves cookies -->
     <script>
-      gtag('js', new Date());
-      gtag('config', 'G-JSQCTTDWQ2');
-    </script>
+    (function() {
+        var loaded = {};
+        function addScript(key, src) {
+            if (loaded[key]) return;
+            loaded[key] = true;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = src;
+            document.head.appendChild(s);
+        }
 
-    <!-- Meta Pixel Code (Conditional on User Cookie Consent) -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
+        // Meta Pixel stub: queues calls, downloads nothing until marketing consent
+        if (!window.fbq) {
+            var n = window.fbq = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+            if (!window._fbq) window._fbq = n;
+            n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+        }
 
-    // Revoke tracking until user explicitly accepts cookies
-    if (!window._ibs_has_marketing_consent) {
-        fbq('consent', 'revoke');
-    } else {
-        fbq('consent', 'grant');
-        fbq('track', 'PageView');
-        window._ibs_fbq_pageview_tracked = true;
-    }
-    fbq('init', '1107839165024404');
+        // Called here for returning visitors, and by cookie-consent.js on every choice
+        window._ibsLoadTags = function(analytics, marketing) {
+            if ((analytics || marketing) && !loaded.gtm) {
+                window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+                addScript('gtm', 'https://www.googletagmanager.com/gtm.js?id=GTM-5WGJH8GW');
+            }
+            if (analytics && !loaded.ga) {
+                gtag('js', new Date());
+                gtag('config', 'G-JSQCTTDWQ2');
+                addScript('ga', 'https://www.googletagmanager.com/gtag/js?id=G-JSQCTTDWQ2');
+            }
+            if (marketing && !loaded.fb) {
+                fbq('consent', 'grant');
+                fbq('init', '1107839165024404');
+                fbq('track', 'PageView');
+                window._ibs_fbq_pageview_tracked = true;
+                addScript('fb', 'https://connect.facebook.net/en_US/fbevents.js');
+            }
+        };
+        window._ibsLoadTags(window._ibs_has_analytics_consent, window._ibs_has_marketing_consent);
+    })();
 
     // Auto-track WhatsApp, Phone, and Lead Clicks for Meta Ads Retargeting ONLY if marketing consent is active
     document.addEventListener('DOMContentLoaded', function() {
@@ -102,10 +110,7 @@
         });
     });
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1107839165024404&ev=PageView&noscript=1"
-    / alt="" aria-hidden="true"></noscript>
-    <!-- End Meta Pixel Code -->
+    <!-- End tracking tags -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>מחשבון חיסכון פנסיוני והשקעות | IBS סוכנות לביטוח ופיננסים</title>
@@ -886,10 +891,6 @@
 <body>
     <a href="#main-content" class="skip-link">דלג לתוכן המרכזי</a>
     
-    <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WGJH8GW"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
     <!-- Accessibility Bar -->
     <button class="accessibility-btn" onclick="toggleAccessibilityMenu(event)" title="תפריט נגישות" aria-label="פתיחת תפריט נגישות" aria-expanded="false" id="accessibilityBtn">
@@ -914,13 +915,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- Header Navigation -->
     <header>
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5WGJH8GW');</script>
-<!-- End Google Tag Manager -->
         <div class="nav-container">
             <a href="index.html" class="brand-logo" style="flex-direction: column; gap: 0; align-items: center; margin-top: 5px;">
                 <img src="assets/logo_premium.jpg" alt="IBS סוכנות לביטוח ופיננסים" style="height: 70px; object-fit: contain; margin-bottom: -12px; mix-blend-mode: multiply; filter: contrast(1.2) brightness(1.1);">
@@ -934,9 +928,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <li><a href="news.html">עיתון שוק ההון</a></li>
                     <li><a href="travel.html">ביטוח נסיעות</a></li>
                     <li><a href="index.html#services">שירותים</a></li>
-                    <li><a href="https://surense.com/app/p/06WNGLU" target="_blank">בדיקת תיק דיגיטלית</a></li>
+                    <li><a href="https://surense.com/app/p/06WNGLU" target="_blank" rel="noopener noreferrer">בדיקת תיק דיגיטלית</a></li>
                     <li><a href="agents.html">סוכני IBS</a></li>
-                    <li><a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" style="background-color: #4285F4; color: white; padding: 6px 14px; border-radius: 20px; font-weight: bold;"><i class="fa-regular fa-calendar"></i> קבע פגישה</a></li>
+                    <li><a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" rel="noopener noreferrer" style="background-color: #4285F4; color: white; padding: 6px 14px; border-radius: 20px; font-weight: bold;"><i class="fa-regular fa-calendar"></i> קבע פגישה</a></li>
                     <li><a href="tel:0586603010" style="background-color: var(--accent-color); color: white; padding: 6px 14px; border-radius: 20px; font-weight: bold;"><i class="fa-solid fa-phone"></i> צור קשר</a></li>
                 </ul>
             </nav>
@@ -1153,11 +1147,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <form onsubmit="sendToWhatsapp(event)">
                 <div class="form-group">
                     <label for="name">שם מלא</label>
-                    <input type="text" id="name" required>
+                    <input type="text" id="name" required autocomplete="name" maxlength="80">
                 </div>
                 <div class="form-group">
                     <label for="phone">טלפון</label>
-                    <input type="tel" id="phone" required>
+                    <input type="tel" id="phone" required autocomplete="tel" inputmode="tel" maxlength="16">
                 </div>
                 <div class="form-group">
                     <label for="service">תחום התעניינות עיקרי</label>
@@ -1173,7 +1167,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 0.8rem;">
                         <input type="checkbox" id="invest-consent" required style="margin-top: 4px; width: 18px; height: 18px; accent-color: #00a896; cursor: pointer; flex-shrink: 0;">
                         <label for="invest-consent" style="font-size: 0.88rem; color: #1e293b; line-height: 1.5; cursor: pointer;">
-                            <strong style="color: #dc2626;">* חובה:</strong> קראתי ואני מאשר/ת את <a href="terms.html" target="_blank" style="color: #0d3b66; text-decoration: underline; font-weight: 700;">תנאי השימוש</a> ו<a href="privacy.html" target="_blank" style="color: #0d3b66; text-decoration: underline; font-weight: 700;">מדיניות הפרטיות</a>, ומסכים/ה למסירת פרטיי לצורך בדיקה ויצירת קשר.
+                            <strong style="color: #dc2626;">* חובה:</strong> קראתי ואני מאשר/ת את <a href="terms.html" target="_blank" rel="noopener noreferrer" style="color: #0d3b66; text-decoration: underline; font-weight: 700;">תנאי השימוש</a> ו<a href="privacy.html" target="_blank" rel="noopener noreferrer" style="color: #0d3b66; text-decoration: underline; font-weight: 700;">מדיניות הפרטיות</a>, ומסכים/ה למסירת פרטיי לצורך בדיקה ויצירת קשר.
                         </label>
                     </div>
                     <div style="display: flex; align-items: flex-start; gap: 10px;">
@@ -1185,7 +1179,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 </div>
                 <button type="submit" class="submit-btn">שלח פנייה מהירה לצוות IBS</button>
                 <p style="font-size: 0.8rem; color: #64748b; margin-top: 0.8rem; line-height: 1.4; text-align: center;">
-                    🔒 מסירת המידע נעשית בהסכמתך ומרצונך החופשי לצורך יצירת קשר ומענה מקצועי. בלחיצה על שליחה הנך מאשר/ת את <a href="privacy.html" target="_blank" style="color: #0d3b66; text-decoration: underline; font-weight: 700;">מדיניות הפרטיות</a>.
+                    🔒 מסירת המידע נעשית בהסכמתך ומרצונך החופשי לצורך יצירת קשר ומענה מקצועי. בלחיצה על שליחה הנך מאשר/ת את <a href="privacy.html" target="_blank" rel="noopener noreferrer" style="color: #0d3b66; text-decoration: underline; font-weight: 700;">מדיניות הפרטיות</a>.
                 </p>
             </form>
         </div>
@@ -1193,13 +1187,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <!-- Floating Action Buttons -->
     <div class="floating-container">
-        <a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" class="floating-btn calendar-float" aria-label="קביעת פגישה" title="קבע פגישה ביומן">
+        <a href="https://calendar.app.google/NXSunujKqCn7ag2J9" target="_blank" rel="noopener noreferrer" class="floating-btn calendar-float" aria-label="קביעת פגישה" title="קבע פגישה ביומן">
             <i class="fa-regular fa-calendar" aria-hidden="true"></i>
         </a>
         <button onclick="downloadVCard()" class="floating-btn vcard-float" aria-label="שמירת איש קשר" title="שמור איש קשר">
             <i class="fa-solid fa-address-card" aria-hidden="true"></i>
         </button>
-        <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%20%D7%A6%D7%95%D7%95%D7%AA%20IBS,%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%99%D7%99%D7%A2%D7%95%D7%A5" class="floating-btn whatsapp-float" target="_blank" aria-label="פנייה בוואטסאפ" title="דברו איתנו ב-WhatsApp">
+        <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%20%D7%A6%D7%95%D7%95%D7%AA%20IBS,%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%99%D7%99%D7%A2%D7%95%D7%A5" class="floating-btn whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="פנייה בוואטסאפ" title="דברו איתנו ב-WhatsApp">
             <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
         </a>
     </div>
@@ -1488,7 +1482,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                          `*תאריך מבוקש:* ${encodeURIComponent(date)}%0A` +
                          `*שעה:* ${encodeURIComponent(time)}`;
 
-            window.open(`https://wa.me/972586603010?text=${text}`, '_blank');
+            window.open(`https://wa.me/972586603010?text=${text}`, '_blank', 'noopener,noreferrer');
         }
 
         // Validation Utility
@@ -1556,7 +1550,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                          `*אישור דיוור שיווקי:* ${encodeURIComponent(marketingConsent)}%0A` +
                          `*הסכמה למדיניות ותנאים:* מאושר`;
 
-            window.open(`https://wa.me/972586603010?text=${text}`, '_blank');
+            window.open(`https://wa.me/972586603010?text=${text}`, '_blank', 'noopener,noreferrer');
         }
 
         // Send Travel Form via WhatsApp
@@ -1578,7 +1572,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                          `*תאריכים:* ${encodeURIComponent(start)} עד ${encodeURIComponent(end)}%0A` +
                          `*מצב רפואי:* ${encodeURIComponent(medical || 'ללא')}`;
 
-            window.open(`https://wa.me/972586603010?text=${text}`, '_blank');
+            window.open(`https://wa.me/972586603010?text=${text}`, '_blank', 'noopener,noreferrer');
         }
 
         // Accessibility Menu
