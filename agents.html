@@ -115,7 +115,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>סוכני IBS | הכירו את צוות הסוכנים – IBS סוכנות לביטוח ופיננסים</title>
-    <meta name="description" content="הכירו את סוכני IBS סוכנות לביטוח ופיננסים: ינון בגיזדה ורועי דתיאל, ומנהל הפגישות רזיאל יהודאי. צוות מקצועי, אובייקטיבי ואמין המלווה משפחות, שכירים ומעסיקים בתכנון פנסיוני וביטוחי.">
+    <meta name="description" content="הכירו את סוכני IBS סוכנות לביטוח ופיננסים: ינון בגיזדה ורועי דתיאל, מנהל הפגישות רזיאל יהודאי והרפרנטית שפרה בגיזדה. צוות מקצועי, אובייקטיבי ואמין המלווה משפחות, שכירים ומעסיקים בתכנון פנסיוני וביטוחי.">
     <meta name="author" content="ינון בגיזדה - IBS סוכנות לביטוח ופיננסים">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.ibs.co.il/agents.html">
@@ -124,7 +124,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.ibs.co.il/agents.html">
     <meta property="og:title" content="סוכני IBS | IBS סוכנות לביטוח ופיננסים">
-    <meta property="og:description" content="הכירו את צוות הסוכנים של IBS סוכנות לביטוח ופיננסים בפתח תקווה: ינון בגיזדה ורועי דתיאל, ומנהל הפגישות רזיאל יהודאי.">
+    <meta property="og:description" content="הכירו את צוות הסוכנים של IBS סוכנות לביטוח ופיננסים בפתח תקווה: ינון בגיזדה ורועי דתיאל, מנהל הפגישות רזיאל יהודאי והרפרנטית שפרה בגיזדה.">
     <meta property="og:image" content="https://www.ibs.co.il/assets/logo_premium.jpg">
     <meta property="og:locale" content="he_IL">
 
@@ -368,6 +368,27 @@
             display: block;
         }
 
+        /* Shown until a photo is available */
+        .agent-photo-initials {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(160deg, #eef2f6 0%, #d5e3ea 100%);
+        }
+
+        .agent-initials {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary-color);
+            color: #ffffff;
+            font-size: 3.6rem;
+            font-weight: 800;
+        }
+
         .agent-role-badge {
             position: absolute;
             bottom: 14px;
@@ -574,7 +595,8 @@
         /* Three agents in one row on wide screens */
         @media (min-width: 1100px) {
             .content-container { max-width: 1280px; }
-            .agents-grid { grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
+            .agents-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.6rem; }
+            .agents-grid .agent-card { flex: 0 0 calc((100% - 3.2rem) / 3); }
             .agent-body { padding: 1.6rem 1.5rem 1.8rem; }
         }
 
@@ -771,6 +793,37 @@
                                 <i class="fa-solid fa-phone" aria-hidden="true"></i> 053-337-2760
                             </a>
                             <a href="https://wa.me/972533372760?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%96%D7%99%D7%90%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A4%D7%92%D7%99%D7%A9%D7%94%20%D7%A2%D7%9D%20%D7%A1%D7%95%D7%9B%D7%9F%20%D7%A9%D7%9C%20IBS" target="_blank" rel="noopener noreferrer" class="agent-btn agent-btn-wa" aria-label="שלח הודעת וואטסאפ לרזיאל יהודאי">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> וואטסאפ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Team member: Shifra Bagizda, agency coordinator -->
+            <article class="agent-card">
+                <div class="agent-photo-wrap agent-photo-initials">
+                    <span class="agent-initials" aria-hidden="true">ש״ב</span>
+                    <span class="agent-role-badge">רפרנטית</span>
+                </div>
+                <div class="agent-body">
+                    <h2 class="agent-name">שפרה בגיזדה</h2>
+                    <div class="agent-subtitle">רפרנטית | צוות IBS סוכנות לביטוח ופיננסים</div>
+                    <p class="agent-bio">
+                        הרפרנטית של IBS והכתובת שלכם לשאלות ולבקשות שוטפות. שפרה מטפלת במסמכים ובטפסים, עוקבת אחרי הטיפול בפנייה שלכם ומעדכנת אתכם בהתקדמות.
+                    </p>
+                    <ul class="agent-specialties">
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> מענה לשאלות ולבקשות שוטפות</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> טיפול במסמכים ובטפסים</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> מעקב אחרי הטיפול בפנייה</li>
+                    </ul>
+                    <div class="agent-contact-box">
+                        <div class="agent-contact-title">יצירת קשר דרך הסוכנות:</div>
+                        <div class="agent-actions">
+                            <a href="tel:0586603010" class="agent-btn agent-btn-phone" aria-label="התקשר לשפרה בגיזדה בטלפון הסוכנות">
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i> 058-660-3010
+                            </a>
+                            <a href="https://wa.me/972586603010?text=%D7%94%D7%99%D7%99%20%D7%A9%D7%A4%D7%A8%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A2%D7%96%D7%A8%D7%94%20%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%95%D7%AA%20IBS" target="_blank" rel="noopener noreferrer" class="agent-btn agent-btn-wa" aria-label="שלח הודעת וואטסאפ לשפרה בגיזדה">
                                 <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> וואטסאפ
                             </a>
                         </div>
