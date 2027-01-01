@@ -1,17 +1,17 @@
 {
   "source": "כלכליסט - שוק ההון (Calcalist Market)",
   "source_url": "https://www.calcalist.co.il/market",
-  "last_updated": "2026-12-31T19:17:36.366Z",
-  "formatted_updated": "יום חמישי, 31 בדצמבר 2026 בשעה 21:17",
+  "last_updated": "2027-01-01T12:06:39.941Z",
+  "formatted_updated": "יום שישי, 1 בינואר 2027 בשעה 14:06",
   "breaking_news": [
     "הבורסה מחליפה מנוע: מניות אנרגיה ותשתיות במקום ביטחוניות ופיננסים - כלכליסט",
+    "האוצר רוצה לשנות את כללי המשחק במערכת הבריאות – כמעט בלי להוסיף שקל - כלכליסט",
     "מי רשאי להמליץ על מניות ברשת? רשות ני\"ע משרטטת גבולות חדשים - כלכליסט",
+    "זינוק של 44% בדמי הניהול של הקרנות הכספיות; 73 מיליון שקל יעברו מכיס החוסכים לבתי ההשקעות - כלכליסט",
     "קרן העושר הסעודית מוכרת מניות בכ־2 מיליארד דולר כדי לצמצם את חובותיה - כלכליסט",
     "מימוש אופציות ענק באלביט: המנכ\"ל בצלאל מכליס מכר מניות ב-323 מיליון שקל - כלכליסט",
-    "זינוק של 44% בדמי הניהול של הקרנות הכספיות; 73 מיליון שקל יעברו מכיס החוסכים לבתי ההשקעות - כלכליסט",
     "הכנסת מאשרת את מילוי קופת החירום: 100% ממס הרכישה ב־2026 יועברו לקרן הפיצויים - כלכליסט",
     "משקיעי הריטייל הצעירים קונים מדדים, המבוגרים רודפים אחרי מניות - כלכליסט",
-    "לא מחכים לאקזיט: עובדי איילנד ימכרו מניות ב-100 מיליון דולר - כלכליסט",
     "אופטימיות בערבון מוגבל - כלכליסט",
     "חוששת מהחובות הבעייתיים: רשות שוק ההון מעמיקה את בדיקת האשראי החוץ-בנקאי לענף הנדל\"ן - כלכליסט"
   ],
@@ -28,11 +28,35 @@
   },
   "side_stories": [
     {
+      "title": "האוצר רוצה לשנות את כללי המשחק במערכת הבריאות – כמעט בלי להוסיף שקל - כלכליסט",
+      "summary": "האוצר רוצה לשנות את כללי המשחק במערכת הבריאות – כמעט בלי להוסיף שקל כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2eGFTOHk2RGh5Sm5LT3ZKd1ZTWVVTS0MydUktVGhCOGdDamZPM2lFQmFlWUJIOVhqRnVKdWdkZnphN05haU1hanR6TkZmY0VJdDRXd1ZaSzBnY3Ywcld0dGY3TDJHYVR2?oc=5",
+      "date": "2027-01-01T11:38:00.000Z",
+      "formattedDate": "1.1.2027, 13:38",
+      "category": "כלכליסט | פנסיה וחיסכון",
+      "categoryKey": "pension",
+      "badgeColor": "#059669",
+      "source": "כלכליסט"
+    },
+    {
       "title": "מי רשאי להמליץ על מניות ברשת? רשות ני\"ע משרטטת גבולות חדשים - כלכליסט",
       "summary": "מי רשאי להמליץ על מניות ברשת? רשות ני\"ע משרטטת גבולות חדשים כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80WUJKQW9KVUVpYmd0emw1bXgtN0s2WmlBY05EYWpxR0NCY3FyYzFLS1Z3Y29RMm12aTUyUENxbkE4RFdnU2tONUtncE5hbmYydXhDWm5TZngzWmNyUlVSVUxNcw?oc=5",
       "date": "2026-12-30T12:00:00.000Z",
       "formattedDate": "30.12.2026, 14:00",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    }
+  ],
+  "articles": [
+    {
+      "title": "זינוק של 44% בדמי הניהול של הקרנות הכספיות; 73 מיליון שקל יעברו מכיס החוסכים לבתי ההשקעות - כלכליסט",
+      "summary": "זינוק של 44% בדמי הניהול של הקרנות הכספיות; 73 מיליון שקל יעברו מכיס החוסכים לבתי ההשקעות כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PR3N1YURaSFU2VUd3SlJpeDZKMEdGY1dhZnJ4eFFlak1Dbk5wcGRfR01WZmJNcTZwalpHbmF1VjFNRzhadE8xcU1KMUg0U1FiRkprUDEtNFNDZEljZVphZHAwYw?oc=5",
+      "date": "2026-12-30T19:02:00.000Z",
+      "formattedDate": "30.12.2026, 21:02",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -48,26 +72,13 @@
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
       "source": "כלכליסט"
-    }
-  ],
-  "articles": [
+    },
     {
       "title": "מימוש אופציות ענק באלביט: המנכ\"ל בצלאל מכליס מכר מניות ב-323 מיליון שקל - כלכליסט",
       "summary": "מימוש אופציות ענק באלביט: המנכ\"ל בצלאל מכליס מכר מניות ב-323 מיליון שקל כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uLW9Ba1dtNVFvVU5EZ3haOGEzUHdJWUp6eDE0bHowdjRwaGhPRmhMZzVzeWxiNnd0dHlsUTlFb0pXQnNFb0tLbElEVk92a0syLTM3SUJMdDdVMEdIUHhaZm9n?oc=5",
       "date": "2026-12-29T13:55:00.000Z",
       "formattedDate": "29.12.2026, 15:55",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "זינוק של 44% בדמי הניהול של הקרנות הכספיות; 73 מיליון שקל יעברו מכיס החוסכים לבתי ההשקעות - כלכליסט",
-      "summary": "זינוק של 44% בדמי הניהול של הקרנות הכספיות; 73 מיליון שקל יעברו מכיס החוסכים לבתי ההשקעות כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PR3N1YURaSFU2VUd3SlJpeDZKMEdGY1dhZnJ4eFFlak1Dbk5wcGRfR01WZmJNcTZwalpHbmF1VjFNRzhadE8xcU1KMUg0U1FiRkprUDEtNFNDZEljZVphZHAwYw?oc=5",
-      "date": "2026-12-30T19:02:00.000Z",
-      "formattedDate": "30.12.2026, 21:02",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -96,17 +107,6 @@
       "source": "כלכליסט"
     },
     {
-      "title": "לא מחכים לאקזיט: עובדי איילנד ימכרו מניות ב-100 מיליון דולר - כלכליסט",
-      "summary": "לא מחכים לאקזיט: עובדי איילנד ימכרו מניות ב-100 מיליון דולר כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VcU9KMnc4WV9WMTlWc2JZemowUGV1N1ozRndWR0xtekN2S0ZDS0FsVjR4dmRFYVlvNGozSTJqQ0NiblAzakxzVnhGdkFvMnhKSnRxVWFOempDWm1FMW9ZWDlfdUlqM3pILWFz?oc=5",
-      "date": "2026-12-21T08:00:00.000Z",
-      "formattedDate": "21.12.2026, 10:00",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
       "title": "אופטימיות בערבון מוגבל - כלכליסט",
       "summary": "אופטימיות בערבון מוגבל כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iUHE3TlRFTnhJR1oxYVdPVDI2eEt3NUk4WEc1am5KYVVXQ1lqM29PTThUUU5PMTV3RFloYjJoMDROdEFPMjBka2FlbFJHNnYzRmN4WjdqU1pGeEpsNTE0a2JfMlZKLUFUQ1E?oc=5",
@@ -126,17 +126,6 @@
       "category": "כלכליסט | נדל\"ן ומשכנתאות",
       "categoryKey": "realestate",
       "badgeColor": "#ea580c",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "בתוך שלוש שנים: שיעור משקי הבית שיכולים לרכוש דירה צנח בחצי - כלכליסט",
-      "summary": "בתוך שלוש שנים: שיעור משקי הבית שיכולים לרכוש דירה צנח בחצי כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zam9uSXhRLTlTNV9JNjlzeGhBalk5eHB2Q3BXSVJlUldKVEE0V3liY0tGdEVXd1Y5OF9zem5mLUpEQVFGc2hwU09sS3FSU2I4Z2VHT1NnVWN3QkhudXp3cWFLbnNhV3JodEE?oc=5",
-      "date": "2026-12-29T11:53:00.000Z",
-      "formattedDate": "29.12.2026, 13:53",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
       "source": "כלכליסט"
     },
     {
@@ -173,36 +162,14 @@
       "source": "כלכליסט"
     },
     {
-      "title": "תחזית אופנהיימר ל-2027: קאמבק לשבבים, חולשה לענקיות הטק - כלכליסט",
-      "summary": "תחזית אופנהיימר ל-2027: קאמבק לשבבים, חולשה לענקיות הטק כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNTJ3STZfZHE4Mllrd0RTRV9iX1pVR0pMWWlmRUNydmlkQVFGSWpYZV9aQUl1SUhKQW42czdWalhiWDN6SzhaZ0YwWG1HVGVZU2YyeW41bzZGM3lWMzlqT0cxVy0?oc=5",
-      "date": "2026-12-25T07:13:00.000Z",
-      "formattedDate": "25.12.2026, 09:13",
-      "category": "כלכליסט | שוק ההון והבורסה",
+      "title": "וול סטריט: מסכמים את 2026 - השנה שלא החליטה מה היא רוצה להיות - כלכליסט",
+      "summary": "וול סטריט: מסכמים את 2026 - השנה שלא החליטה מה היא רוצה להיות כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YOWdmUTUtMnNHRlBWd1doNWR5Q2NDeFlmN3dLbDlnaE5lcDJKbHhxOWV6WUtiZTVHSWJxVkgwazRBc1BWMEx0S1MxaW12dGlwMkZQTV9HSWZFMjA2WUxnTDZTOA?oc=5",
+      "date": "2026-12-30T04:00:00.000Z",
+      "formattedDate": "30.12.2026, 06:00",
+      "category": "כלכליסט | וול סטריט ומדדים",
       "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "הדולר יציב על 3.32 שקלים, היורו מתחזק מול המטבע הישראלי - כלכליסט",
-      "summary": "הדולר יציב על 3.32 שקלים, היורו מתחזק מול המטבע הישראלי כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZdTVEN2h6TlhNQjFLV2J2YUVvMU5FQ2VZYXBOZllySWhHTURESmZfWG4zWjZETUp5Q1VQbmM2V0FyeHFDc19DQmo0MlFRTEw5T1dvZkVhaGRsOEJpeFVSTGdLbw?oc=5",
-      "date": "2026-12-29T11:28:00.000Z",
-      "formattedDate": "29.12.2026, 13:28",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
-      "source": "כלכליסט"
-    },
-    {
-      "title": "ענקית ההשקעות נכשלה מול הישראלים: טמפלטון סוגרת את קרנות הנאמנות בארץ - כלכליסט",
-      "summary": "ענקית ההשקעות נכשלה מול הישראלים: טמפלטון סוגרת את קרנות הנאמנות בארץ כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91WmtNWDZBR1RsRHVRQjB3eDZSQzI2LXI0cUx3NktfeVB0eGJZbkNyejMwMzlVbFd2MjFsY1NUQ1c3T0JzdS1pSFdQejh4endkLW5TSTdwc0FLOVUzcm8za0F4MV8?oc=5",
-      "date": "2026-12-27T04:03:00.000Z",
-      "formattedDate": "27.12.2026, 06:03",
-      "category": "כלכליסט | שוק ההון והבורסה",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#dc2626",
+      "badgeColor": "#0284c7",
       "source": "כלכליסט"
     },
     {
@@ -217,17 +184,6 @@
       "source": "כלכליסט"
     },
     {
-      "title": "וול סטריט: מסכמים את 2026 - השנה שלא החליטה מה היא רוצה להיות - כלכליסט",
-      "summary": "וול סטריט: מסכמים את 2026 - השנה שלא החליטה מה היא רוצה להיות כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YOWdmUTUtMnNHRlBWd1doNWR5Q2NDeFlmN3dLbDlnaE5lcDJKbHhxOWV6WUtiZTVHSWJxVkgwazRBc1BWMEx0S1MxaW12dGlwMkZQTV9HSWZFMjA2WUxnTDZTOA?oc=5",
-      "date": "2026-12-30T04:00:00.000Z",
-      "formattedDate": "30.12.2026, 06:00",
-      "category": "כלכליסט | וול סטריט ומדדים",
-      "categoryKey": "wallstreet",
-      "badgeColor": "#0284c7",
-      "source": "כלכליסט"
-    },
-    {
       "title": "בדרך לרפורמות בתחבורה: טרנר מנסה לנטרל את התנגדות העובדים - כלכליסט",
       "summary": "בדרך לרפורמות בתחבורה: טרנר מנסה לנטרל את התנגדות העובדים כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhWFk4MWdGMTVjRkxId2JrbUdTYkJ4YjdpbFpfVklCenBjWE11QVkxVHlvTHU0enZEUUVGaFFGcTZjdklubGd1c21IdmpEbV9lRVJtWlNNQUtVWHl6UEotZ2FRcGgxUWpL?oc=5",
@@ -239,11 +195,11 @@
       "source": "כלכליסט"
     },
     {
-      "title": "דן אמיגה: “צריך לתת לעובדים לפגוש את הכסף\" - כלכליסט",
-      "summary": "דן אמיגה: “צריך לתת לעובדים לפגוש את הכסף\" כלכליסט",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83Q0xmNVY1dWNOeEFlT1MxMFVzTlJ0ZTkyc1AzTy1ac1kxXzg4T2NQRV81MnZscklaSlBGOGRjeEhpSlJxNHNYbFhBWkY3VW16OFVzdF9HUjQxV0RkZXp5eHE4R29lRktIX1E?oc=5",
-      "date": "2026-12-30T11:00:00.000Z",
-      "formattedDate": "30.12.2026, 13:00",
+      "title": "אמפרסט בוחנת את הנפקת \"המוח\" של כיפת ברזל לפי שווי של 250 מיליון דולר - כלכליסט",
+      "summary": "אמפרסט בוחנת את הנפקת \"המוח\" של כיפת ברזל לפי שווי של 250 מיליון דולר כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HVEl0ZDFoVlFmbUJibHAwM3AzRFd5UzN5bmxXSnJvTFVWeFdTNm1qYm5GRXppWnJuaFp2YWRiMG01VG9ET0JpQ0lTX1dhR0t6MHh2RUlGbXNuWEoyUTRQdDVuTQ?oc=5",
+      "date": "2026-12-28T04:00:00.000Z",
+      "formattedDate": "28.12.2026, 06:00",
       "category": "כלכליסט | שוק ההון והבורסה",
       "categoryKey": "wallstreet",
       "badgeColor": "#dc2626",
@@ -283,6 +239,17 @@
       "source": "כלכליסט"
     },
     {
+      "title": "הדולר יציב על 3.32 שקלים, היורו מתחזק מול המטבע הישראלי - כלכליסט",
+      "summary": "הדולר יציב על 3.32 שקלים, היורו מתחזק מול המטבע הישראלי כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZdTVEN2h6TlhNQjFLV2J2YUVvMU5FQ2VZYXBOZllySWhHTURESmZfWG4zWjZETUp5Q1VQbmM2V0FyeHFDc19DQmo0MlFRTEw5T1dvZkVhaGRsOEJpeFVSTGdLbw?oc=5",
+      "date": "2026-12-29T11:28:00.000Z",
+      "formattedDate": "29.12.2026, 13:28",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
       "title": "סוף לטיסות לקורפו: הפניקס מפסיקה לשלם עמלות ליועצי המשכנתאות - כלכליסט",
       "summary": "סוף לטיסות לקורפו: הפניקס מפסיקה לשלם עמלות ליועצי המשכנתאות כלכליסט",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRMkJ3SGdtVWZ4NldHVEpjZWt1Qm14N29HV3Vmak5pazI1d2tiWGQ3N0hpWk1vLU1aWHJUQ3Zpb3ZTdk5aNzd4eXlKeUVtQjVPM1pxakFkcEdNVUtRUWJKRG1vb282bzAt?oc=5",
@@ -291,6 +258,39 @@
       "category": "כלכליסט | פנסיה וחיסכון",
       "categoryKey": "pension",
       "badgeColor": "#059669",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "בדרך ל-18 אלף דירות: הבעיות שמעכבות את הפרויקט הענק בחולון - כלכליסט",
+      "summary": "בדרך ל-18 אלף דירות: הבעיות שמעכבות את הפרויקט הענק בחולון כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92VU1TS0xEelNKd1lDT0I1MzVxelJlT1pxT1hfdURSRzZVVkF1OTYzODhCVmtSWDMxOUVlS3NKa250UXNGUkNSV0h2OEh5WmpmdzlYMzY1Z25Ba0hIajBpSUIwR01TNGlDZ1E?oc=5",
+      "date": "2026-12-28T14:56:00.000Z",
+      "formattedDate": "28.12.2026, 16:56",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "הממשלה צפויה לאשר ביום ראשון: יצחק גולדקנופף בראש קבינט הדיור - כלכליסט",
+      "summary": "הממשלה צפויה לאשר ביום ראשון: יצחק גולדקנופף בראש קבינט הדיור כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aQ1lNbnZLREJyUjFqQTd3VVZrUW9ZSW9FY2l4VUxZRjdULTBZVGthd0lmTkNRdkc3bXRKeXRacllzbTZtWFc0RFFMdkJLcmhSZUozeTBSTlNrZnRzSHJzcnlHTDVNeWc4OGc?oc=5",
+      "date": "2026-12-31T14:46:00.000Z",
+      "formattedDate": "31.12.2026, 16:46",
+      "category": "כלכליסט | נדל\"ן ומשכנתאות",
+      "categoryKey": "realestate",
+      "badgeColor": "#ea580c",
+      "source": "כלכליסט"
+    },
+    {
+      "title": "גינויים בעולם למתקפה האמריקאית בקובה; \"אנחנו לא צריכים עוד מלחמה\" - כלכליסט",
+      "summary": "גינויים בעולם למתקפה האמריקאית בקובה; \"אנחנו לא צריכים עוד מלחמה\" כלכליסט",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92N0VhUkY4QmtodmlQaDVVWU52UmNMN3dyMVdzQkRMSVlFajhrUUE1Ny1qa2gtMDY3QVA3ZE8tUnQ4OGpzcWcwUVRIekNBMXhyeEpsdkZ0dFU3ZEhiMkp3MnBOa3Y4RHhjQkE?oc=5",
+      "date": "2026-12-28T15:57:00.000Z",
+      "formattedDate": "28.12.2026, 17:57",
+      "category": "כלכליסט | שוק ההון והבורסה",
+      "categoryKey": "wallstreet",
+      "badgeColor": "#dc2626",
       "source": "כלכליסט"
     }
   ]
